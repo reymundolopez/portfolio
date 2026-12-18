@@ -15,9 +15,25 @@
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   }
 
+  body.portfolio-a {
+    background-color: #ffffff;
+    color: #14162b;
+    overflow-x: clip;
+  }
+
+  body.portfolio-a ::selection {
+    background-color: rgba(79, 70, 229, 0.16);
+    color: #14162b;
+  }
+
   ::selection {
     background-color: rgba(192, 92, 42, 0.2);
     color: #1a1816;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4f46e5;
+    outline-offset: 2px;
   }
 }
 
@@ -26,47 +42,183 @@
   letter-spacing: -0.02em;
 }
 
-.status-pulse {
-  animation: pulse-dot 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+/* Direction A fluid display typography & tracking */
+.display-h1 {
+  font-size: clamp(2.35rem, 1.35rem + 4.3vw, 4.35rem);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+  font-weight: 800;
 }
 
-@keyframes pulse-dot {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.4; transform: scale(0.9); }
+.display-h2 {
+  font-size: clamp(1.95rem, 1.3rem + 2.4vw, 3.05rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 800;
 }
 
-.card-hover-transition {
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+.display-banner-h2 {
+  font-size: clamp(2.15rem, 1.3rem + 3.2vw, 3.65rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  font-weight: 800;
 }
 
-.card-hover-transition:hover {
+.display-metric {
+  font-size: clamp(2.25rem, 1.65rem + 2.2vw, 3.35rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+
+/* Proof card hover lift */
+.proof-card {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.proof-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px -5px rgba(50, 40, 30, 0.05);
 }
 
-/* Custom warm scrollbar */
-::-webkit-scrollbar {
+/* Native <dialog> mobile navigation sheet */
+dialog.mobile-sheet {
+  margin: 0 0 0 auto;
+  padding: 0;
+  width: min(21rem, 86dvw);
+  max-width: none;
+  height: 100dvh;
+  max-height: 100dvh;
+  border: 0;
+  border-left: 1px solid #e6e6ef;
+  background-color: #ffffff;
+  color: #14162b;
+  box-shadow: -12px 0 36px rgba(20, 22, 43, 0.12);
+}
+
+dialog.mobile-sheet::backdrop {
+  background-color: rgba(20, 22, 43, 0.38);
+  backdrop-filter: blur(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .proof-card {
+    transition: none;
+  }
+}
+
+/* Custom scrollbar for non-Direction-A pages if any */
+body:not(.portfolio-a) ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
-::-webkit-scrollbar-track {
-  background: #fbf8f5;
+/* Direction A CV page & strict ATS @media print stylesheet */
+body.cv-page {
+  background-color: #ffffff;
+  color: #14162b;
+  overflow-x: clip;
 }
 
-::-webkit-scrollbar-thumb {
-  background: #eae4dc;
-  border-radius: 9999px;
+body.cv-page ::selection {
+  background-color: rgba(79, 70, 229, 0.16);
+  color: #14162b;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: #c05c2a;
+@page {
+  size: letter;
+  margin: 0.55in 0.6in;
 }
 
-.drawer-backdrop {
-  transition: opacity 0.25s ease-in-out;
-}
+@media print {
+  .no-print {
+    display: none !important;
+  }
 
-.drawer-panel {
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  html,
+  body.cv-page {
+    background-color: #ffffff !important;
+    color: #111111 !important;
+    font-size: 10pt !important;
+    line-height: 1.38 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .cv-document {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .cv-document h1 {
+    font-size: 18pt !important;
+    line-height: 1.15 !important;
+    color: #111111 !important;
+    margin-bottom: 2pt !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cv-document h2 {
+    font-size: 11pt !important;
+    line-height: 1.25 !important;
+    color: #111111 !important;
+    border-bottom: 0.75pt solid #d4d4d8 !important;
+    padding-bottom: 2pt !important;
+    margin-top: 10pt !important;
+    margin-bottom: 6pt !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cv-document h3 {
+    font-size: 10.5pt !important;
+    line-height: 1.25 !important;
+    color: #111111 !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cv-document p,
+  .cv-document li,
+  .cv-document span,
+  .cv-document strong,
+  .cv-document a {
+    color: #111111 !important;
+    font-size: 10pt !important;
+    line-height: 1.36 !important;
+    text-decoration: none !important;
+    background: transparent !important;
+  }
+
+  .cv-document .cv-role {
+    border-top: none !important;
+    padding-top: 0 !important;
+    margin-bottom: 8pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cv-document section {
+    margin-bottom: 8pt !important;
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .cv-document ul {
+    margin-top: 3pt !important;
+    margin-bottom: 0 !important;
+  }
+
+  .cv-document li {
+    margin-bottom: 2.5pt !important;
+  }
 }

@@ -17,5 +17,9 @@ export default defineConfig({
   server: {
     port: 5180,
     host: true,
+    allowedHosts: true,
+  },
+  preview: {
+    allowedHosts: true,
   },
 });

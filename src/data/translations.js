@@ -1,329 +1,315 @@
 export const translations = {
   en: {
+    meta: {
+      title: "Reymundo López — Lead Software Engineer & Systems Architect",
+      description: "15+ years building mission-critical platforms, payment systems, and AI-native tools that scale under real traffic—from 5M+ daily transit riders to zero-fee CoDi payments."
+    },
     nav: {
-      role: "Software Consultant & Full-Stack",
-      whatIDo: "Solutions",
-      howIWork: "How I Work",
-      cvLink: "Technical CV",
-      contact: "Contact",
-      getInTouch: "Get in Touch"
+      brand: "Reymundo López",
+      proof: "Proof",
+      experience: "Experience",
+      workWithMe: "Work with me",
+      cv: "CV",
+      letsTalk: "Let's talk",
+      menuOpen: "Open menu",
+      menuClose: "Close menu",
+      languageLabel: "Language"
     },
     hero: {
-      experienceBadge: "15+ Years Experience",
-      engagementBadge: "Flexible Engagement",
-      location: "Mexico • Working Worldwide (Remote & On-Site)",
-      consultantTag: "Software Consultant & Full-Stack Engineer",
-      title: "I build custom web applications and intelligent software that help you sell more, streamline operations, and spend less.",
-      subtitle: "From modern web platforms that eliminate messy spreadsheets to automated 24/7 customer assistants—I build reliable, high-performance technology adapted to your real business needs, whether on a project, contract, or advisory basis.",
-      ctaPrimary: "Chat on WhatsApp",
-      ctaSecondary: "View Solutions"
+      rolePill: "Lead Software Engineer · Systems & AI Architect",
+      title: "From zero to production—without the fragile code.",
+      lead: "15+ years building mission-critical platforms, payment systems, and AI-native developer tools that scale under real traffic. From 5M+ daily transit riders in Chicago to zero-fee CoDi payments and MCP tooling.",
+      ctaPrimary: "Let's talk",
+      waPrefilled: "Hi Reymundo, I saw your portfolio and would like to talk about working together.",
+      ctaLinkedIn: "LinkedIn",
+      ctaCv: "See CV",
+      portraitAlt: "Portrait of Reymundo López"
     },
-    proofStrip: {
-      title: "Proven Engineering Experience & Systems Developed For:",
-      org1Title: "Chicago Transit Systems",
-      org1Sub: "Metra & CTA (5M+ daily trips)",
-      org2Title: "Coforge",
-      org2Sub: "IoT Hardware & Security (5,000+ terminals)",
-      org3Title: "Anexinet",
-      org3Sub: "Cloud Modernization & Microservices",
-      org4Title: "Unosquare",
-      org4Sub: "Enterprise Mobility & Digital Engineering"
+    trustStrip: {
+      label: "15+ years shipping systems for",
+      orgs: [
+        "Chicago Transit (CTA / Metra)",
+        "Coforge",
+        "Anexinet",
+        "Unosquare"
+      ]
     },
-    whatIDo: {
-      eyebrow: "01 • SOLUTIONS FOR YOUR BUSINESS",
-      title: "How Can I Help You Sell More & Spend Less?",
-      subtitle: "Practical, high-return digital tools engineered to eliminate manual friction and drive measurable revenue.",
-      services: [
+    spotlight: {
+      eyebrow: "FEATURED BUILD · HACKATÓN MÉXICO",
+      partners: "pey · SpaceX Super Intelligence · AI Builders México",
+      title: "AakPay MX 🐢 — Zero-Fee CoDi Payments + MCP Server for AI Agents",
+      lead: "Pay or charge anyone in Mexico via CoDi with just a phone—no app install, no friction, zero fees.",
+      bizLabel: "Businesses",
+      bizText: "Instant CoDi payment links, batch payouts, cash-on-delivery collection, and employee expense requests.",
+      devLabel: "Developers & AI Agents",
+      devText: "Built-in CLI + MCP server so any LLM or coding agent integrates AakPay MX automatically—no digging through confusing docs.",
+      tryLive: "Try it live",
+      watchDemo: "Watch demo",
+      terminalTag: "MCP + CLI READY",
+      terminalLabel: "aakpay-mx-mcp · agent session"
+    },
+    proof: {
+      heading: "Sound familiar?",
+      cards: [
         {
-          id: "srv_software",
-          icon: "code",
-          title: "Custom Web Applications & Platforms",
-          tag: "Sell More • Streamline Operations",
-          desc: "Replace clumsy spreadsheets, lost notes, and disjointed tools with a fast, modern web application built specifically around how your business quotes, bills, and fulfills orders.",
-          takeaway: "Tailor-made ownership & zero software bloat"
+          theme: "lavender",
+          quote: "\"Our mobile payments can't go down at rush hour.\"",
+          metric: "5M+ trips/day",
+          context: "Chicago Transit (Ventra / CTA / Metra) via Unosquare",
+          body: "Contactless mobile ticketing and first-wave Apple Pay with sub-second fare validation and zero rush-hour downtime."
         },
         {
-          id: "srv_ai",
-          icon: "ai",
-          title: "Intelligent Assistants & WhatsApp Automation",
-          tag: "24/7 Availability • Instant Response",
-          desc: "Never lose a customer inquiry again. Automated assistants answer questions, share catalogs, schedule appointments, and capture qualified leads on WhatsApp even while you sleep.",
-          takeaway: "Instant customer replies & zero missed sales"
+          theme: "mint",
+          quote: "\"We have thousands of field devices and strict security needs.\"",
+          metric: "99.995%",
+          context: "Uptime across 5,000+ live IoT terminals at Coforge",
+          body: "High-throughput backend APIs, peer-to-peer FaceID biometric 2FA, and real-time ELK telemetry."
         },
         {
-          id: "srv_growth",
-          icon: "rocket",
-          title: "Process Optimization & Inventory Control",
-          tag: "Time Savings • Real-Time Numbers",
-          desc: "Connect your inventory, sales channels, and customer records in real time. Know your exact figures at a glance on your phone without spending weekends reconciling spreadsheets.",
-          takeaway: "Clear real-time data for confident decisions"
+          theme: "peach",
+          quote: "\"Our legacy monolith is slowing every release.\"",
+          metric: "Zero → K8s",
+          context: "Cloud modernization at Anexinet & Hatch Startups",
+          body: "Led monolith-to-Kubernetes migrations and AWS/Terraform greenfield platforms so teams ship reproducibly in minutes."
         },
         {
-          id: "srv_cloud",
-          icon: "shield",
-          title: "High-Reliability Architecture & Cloud Stability",
-          tag: "Zero Crashes • Bank-Grade Security",
-          desc: "Bulletproof cloud infrastructure that never goes down during high-traffic revenue peaks (seasonal launches, holidays, peak sales), keeping your data protected and accessible.",
-          takeaway: "Guaranteed uptime when it counts most"
+          theme: "butter",
+          quote: "\"Our team needs AI workflows that actually ship to production.\"",
+          metric: "Agentic SDLC",
+          context: "AI developer platforms & MCP tooling",
+          body: "Built custom AI developer skills, SDLC automation at Coforge, and the AakPay MX CLI + MCP server for autonomous coding-agent integration."
         }
       ]
     },
-    howIWork: {
-      eyebrow: "02 • COLLABORATION & PROCESS",
-      title: "A Simple, Transparent Process & Flexible Engagement",
-      subtitle: "Technology should solve your headaches, not create new ones. Here is how we work together from day one:",
-      steps: [
+    experience: {
+      heading: "Where I've done it",
+      rows: [
         {
-          num: "01",
-          icon: "chat",
-          title: "Discovery & Real Needs Assessment",
-          desc: "We connect (video call or coffee) to understand your exact operational bottlenecks, manual time sinks, or growth goals. No confusing jargon—just clear business objectives."
+          company: "Coforge",
+          meta: "Lead Software Engineer · 2021–Present",
+          summary: "5,000+ daily IoT terminals at 99.995% uptime, peer-to-peer FaceID biometric 2FA, zero-downtime Kubernetes deployments, and Agentic AI developer workflows."
         },
         {
-          num: "02",
-          icon: "plan",
-          title: "Tailored Architecture & Solution",
-          desc: "I design a pragmatic roadmap with the exact tools your business needs. You get a transparent breakdown of scope, timeline, and the engagement model that fits your budget."
+          company: "Anexinet & Hatch Startups",
+          meta: "Software Architect · 2018–2021",
+          summary: "Led monolith-to-Kubernetes cloud modernization and greenfield AWS/Terraform platforms for high-compliance HealthTech and InsurTech products."
         },
         {
-          num: "03",
-          icon: "launch",
-          title: "Build, Launch & Continuous Support",
-          desc: "I engineer and deploy your solution with rigorous automated testing, train your team so it's effortless to use, and provide ongoing support so everything runs smoothly."
+          company: "Unosquare",
+          meta: "Senior Mobile Systems Engineer · 2014–2018",
+          summary: "Built Chicago Transit Ventra/CTA mobile ticketing serving 5M+ daily riders and shipped first-wave Apple Pay contactless fare integration."
         }
       ],
-      modelsEyebrow: "FLEXIBLE ENGAGEMENT MODELS",
-      modelsTitle: "I Adapt to Your Business Model, Not the Other Way Around",
-      modelsSubtitle: "Whether you need a full turnkey platform, dedicated engineering muscle, or targeted advisory, we choose what works best for you:",
-      models: [
-        {
-          id: "model_project",
-          icon: "target",
-          badge: "By Project",
-          title: "Defined Scope & Milestones",
-          desc: "Ideal when you have a specific system, web app, or automation to build. We define clear deliverables, milestones, and a predictable schedule."
-        },
-        {
-          id: "model_contract",
-          icon: "briefcase",
-          badge: "Dedicated Contractor",
-          title: "Embedded Senior Engineering",
-          desc: "Weekly or monthly senior engineering leadership for startups or growing teams needing dedicated full-stack architecture and rapid delivery."
-        },
-        {
-          id: "model_advisory",
-          icon: "clock",
-          badge: "Hourly & Advisory",
-          title: "Consulting & Fast Problem Solving",
-          desc: "Flexible on-demand consulting to troubleshoot critical bottlenecks, conduct architectural reviews, or define your tech roadmap."
-        }
-      ]
+      earlierLabel: "Earlier:",
+      earlierList: "ITexico, Universidad De La Salle Bajío, HDI Seguros",
+      cvLink: "Full Technical CV →",
+      pdfLink: "Download PDF"
     },
-    techCard: {
-      eyebrow: "03 • TECHNICAL LEADERS & HR",
-      title: "Looking for in-depth architectural specs or my full CV?",
-      desc: "For engineering managers, CTOs, and recruiters: review the complete breakdown of architectures (TypeScript, Kubernetes on AWS EKS, ELK Stack, Terraform IaC, biometric 2FA) or download the printable CV in PDF.",
-      btn: "View Full Technical CV & Architecture →",
-      pdfBtn: "Download PDF"
-    },
-    contact: {
-      eyebrow: "04 • DIRECT CONTACT",
-      title: "Have a Project in Mind? Let's Talk.",
-      subtitle: "Whether you need a custom web application, AI automation, or senior engineering contractor capacity, I am here to help. Reach out directly below:",
-      whatsappBtn: "Chat Directly on WhatsApp",
-      whatsappSub: "Fastest response • Ideal for immediate consultations and project scoping",
-      cards: {
-        whatsapp: {
-          label: "WhatsApp",
-          value: "+52 476 728 0600",
-          tag: "Fastest Response",
-          prefilled: "Hello Reymundo, I saw your portfolio and would like to discuss a project / consulting collaboration..."
-        },
-        email: {
-          label: "Direct Email",
-          value: "me@reymundolopez.com",
-          tag: "Proposals & Inquiries"
-        },
-        linkedin: {
-          label: "LinkedIn",
-          value: "linkedin.com/in/reymundolopez",
-          tag: "Professional Network"
-        },
-        github: {
-          label: "GitHub",
-          value: "github.com/reymundolopez",
-          tag: "Code & Open Source"
-        }
+    workWithMe: {
+      heading: "Two ways to work with me",
+      fullTime: {
+        eyebrow: "Full-time / Embedded",
+        title: "Join your team",
+        subtitle: "Lead / Staff Engineer or Systems Architect embedded directly with your engineering org.",
+        bullets: [
+          "Own end-to-end systems, cloud, and AI architecture",
+          "Ship resilient platforms without fragile code or rewrites",
+          "Unblock CI/CD pipelines and level up senior execution"
+        ],
+        cta: "Talk about a role",
+        mailSubject: "Full-time / Lead Engineering Role — Reymundo López",
+        mailBody: "Hi Reymundo,\n\nWe're looking for a Lead / Staff Engineer or Systems Architect. Here's a quick overview of the role:"
+      },
+      consulting: {
+        eyebrow: "Consulting / Scoped Build",
+        title: "Solve one hard problem",
+        subtitle: "A scoped product build, AI/MCP integration, or architecture rescue.",
+        bullets: [
+          "Take an AI, fintech, or web product from zero to production",
+          "Ship custom MCP servers, CLIs, and agentic workflows",
+          "Unstick legacy monoliths, Kubernetes, or reliability bottlenecks"
+        ],
+        cta: "Ask about consulting",
+        mailSubject: "Consulting / Scoped Build Inquiry — Reymundo López",
+        mailBody: "Hi Reymundo,\n\nWe have a scoped project / architecture challenge we'd like help with:"
       }
     },
-    footer: {
-      tagline: "Reymundo López — Software Consultant & Full-Stack Engineer.",
-      location: "Mexico • Working with clients worldwide (Remote & On-Site)",
-      copyright: "© 2025 Reymundo López. Pragmatic, reliable, and built for business results."
+    contact: {
+      heading: "Tell me what you're building.",
+      availability: "Open to Staff/Lead roles and selective consulting. Remote from Mexico on U.S. Central time.",
+      whatsapp: {
+        label: "WhatsApp",
+        value: "+52 476 728 0600"
+      },
+      email: {
+        label: "Email",
+        value: "me@reymundolopez.com"
+      },
+      linkedin: {
+        label: "LinkedIn",
+        value: "Reymundo López"
+      },
+      github: {
+        label: "GitHub",
+        value: "@reymundolopez"
+      }
     }
   },
 
   es: {
+    meta: {
+      title: "Reymundo López — Lead Software Engineer & Arquitecto de Sistemas",
+      description: "Más de 15 años construyendo plataformas críticas, sistemas de pagos y herramientas nativas de IA que escalan en producción—desde 5M+ de viajes diarios hasta pagos CoDi sin comisiones."
+    },
     nav: {
-      role: "Consultor de Software & Full-Stack",
-      whatIDo: "Soluciones",
-      howIWork: "Cómo Trabajo",
-      cvLink: "CV Técnico",
-      contact: "Contacto",
-      getInTouch: "Contactar"
+      brand: "Reymundo López",
+      proof: "Resultados",
+      experience: "Experiencia",
+      workWithMe: "Colaborar",
+      cv: "CV",
+      letsTalk: "Hablemos",
+      menuOpen: "Abrir menú",
+      menuClose: "Cerrar menú",
+      languageLabel: "Idioma"
     },
     hero: {
-      experienceBadge: "15+ Años de Experiencia",
-      engagementBadge: "Colaboración Flexible",
-      location: "México • Proyectos Remotos & Presenciales (Global)",
-      consultantTag: "Consultor de Software & Desarrollador Full-Stack",
-      title: "Desarrollo aplicaciones web a la medida y software que te ayudan a vender más, optimizar tus procesos y gastar menos.",
-      subtitle: "Desde plataformas web que reemplazan hojas de cálculo desordenadas hasta asistentes automáticos de atención 24/7—construyo tecnología confiable y de alto rendimiento adaptada a las necesidades reales de tu negocio, ya sea por proyecto, contrato o asesoría.",
-      ctaPrimary: "Platiquemos por WhatsApp",
-      ctaSecondary: "Ver Soluciones"
+      rolePill: "Lead Software Engineer · Arquitecto de Sistemas e IA",
+      title: "De cero a producción—sin código frágil.",
+      lead: "Más de 15 años diseñando plataformas críticas, sistemas de pago y herramientas con IA que resisten tráfico real. Desde 5M+ de viajes diarios en Chicago hasta pagos CoDi sin comisiones y servidores MCP.",
+      ctaPrimary: "Hablemos",
+      waPrefilled: "Hola Reymundo, vi tu portafolio y me gustaría platicar sobre colaborar juntos.",
+      ctaLinkedIn: "LinkedIn",
+      ctaCv: "Ver CV",
+      portraitAlt: "Retrato de Reymundo López"
     },
-    proofStrip: {
-      title: "Sistemas desarrollados y experiencia técnica comprobada en:",
-      org1Title: "Chicago Transit Systems",
-      org1Sub: "Metra & CTA (5M+ viajes diarios)",
-      org2Title: "Coforge",
-      org2Sub: "Hardware IoT & Seguridad (5,000+ terminales)",
-      org3Title: "Anexinet",
-      org3Sub: "Modernización Cloud & Microservicios",
-      org4Title: "Unosquare",
-      org4Sub: "Movilidad Empresarial & Plataformas Globales"
+    trustStrip: {
+      label: "15+ años entregando sistemas para",
+      orgs: [
+        "Chicago Transit (CTA / Metra)",
+        "Coforge",
+        "Anexinet",
+        "Unosquare"
+      ]
     },
-    whatIDo: {
-      eyebrow: "01 • SOLUCIONES PARA TU NEGOCIO",
-      title: "¿Cómo Puedo Ayudarte a Vender Más y Gastar Menos?",
-      subtitle: "Herramientas digitales prácticas y de alto retorno diseñadas para eliminar tareas manuales y multiplicar ventas.",
-      services: [
+    spotlight: {
+      eyebrow: "PROYECTO DESTACADO · HACKATÓN MÉXICO",
+      partners: "pey · SpaceX Super Intelligence · AI Builders México",
+      title: "AakPay MX 🐢 — Pagos CoDi Sin Comisiones + Servidor MCP para Agentes de IA",
+      lead: "Paga o cobra a cualquier persona en México vía CoDi solo con el teléfono—sin instalar apps, sin fricción y con cero comisiones.",
+      bizLabel: "Empresas",
+      bizText: "Cobros instantáneos por enlace CoDi, dispersión masiva de pagos, cobro contra entrega y solicitudes de gastos de empleados.",
+      devLabel: "Developers y Agentes de IA",
+      devText: "CLI integrado y servidor MCP para que cualquier LLM o agente de código integre AakPay MX automáticamente—sin leer documentación confusa.",
+      tryLive: "Pruébalo en vivo",
+      watchDemo: "Ver demo",
+      terminalTag: "MCP + CLI LISTO",
+      terminalLabel: "aakpay-mx-mcp · sesión de agente"
+    },
+    proof: {
+      heading: "¿Te suena familiar?",
+      cards: [
         {
-          id: "srv_software",
-          icon: "code",
-          title: "Aplicaciones Web a la Medida",
-          tag: "Ventas Ágiles • Operación Fluida",
-          desc: "Reemplaza hojas de cálculo desordenadas, libretas y herramientas dispersas por una aplicación web moderna y rápida, diseñada exactamente para cómo cotizas, vendes y administras tus pedidos.",
-          takeaway: "Control total y adaptado a tu negocio real"
+          theme: "lavender",
+          quote: "\"Nuestros pagos móviles no pueden caerse en hora pico.\"",
+          metric: "5M+ viajes/día",
+          context: "Chicago Transit (Ventra / CTA / Metra) vía Unosquare",
+          body: "Boletaje móvil sin contacto y Apple Pay de primera ola con validación en subsegundos y cero caídas en hora pico."
         },
         {
-          id: "srv_ai",
-          icon: "ai",
-          title: "Asistentes con IA & Automatización de WhatsApp",
-          tag: "Atención 24/7 • Respuestas Inmediatas",
-          desc: "Deja de perder clientes por no contestar a tiempo. Asistentes inteligentes responden dudas, comparten catálogos, agendan citas y registran pedidos en WhatsApp las 24 horas del día.",
-          takeaway: "Cero clientes desatendidos y ventas al instante"
+          theme: "mint",
+          quote: "\"Tenemos miles de dispositivos en campo y exigencias estrictas de seguridad.\"",
+          metric: "99.995%",
+          context: "Disponibilidad en 5,000+ terminales IoT activas en Coforge",
+          body: "APIs backend de alto rendimiento, autenticación biométrica 2FA FaceID peer-to-peer y telemetría ELK en tiempo real."
         },
         {
-          id: "srv_growth",
-          icon: "rocket",
-          title: "Control de Inventarios & Optimización Operativa",
-          tag: "Ahorro de Horas • Cuentas Claras",
-          desc: "Conecta tu inventario, ventas y clientes en tiempo real. Conoce tus ganancias y existencias desde tu celular en segundos sin pasar fines de semana cuadrando números.",
-          takeaway: "Información en tiempo real para decidir con certeza"
+          theme: "peach",
+          quote: "\"Nuestro monolito legado frena cada lanzamiento.\"",
+          metric: "Cero → K8s",
+          context: "Modernización cloud en Anexinet & Hatch Startups",
+          body: "Lideré migraciones de monolitos a Kubernetes y plataformas greenfield en AWS/Terraform para desplegar de forma reproducible en minutos."
         },
         {
-          id: "srv_cloud",
-          icon: "shield",
-          title: "Arquitectura Confiable & Blindaje en la Nube",
-          tag: "Disponibilidad Continua • Datos Seguros",
-          desc: "Sistemas blindados que no se caen ni se congelan en días de alta venta (quincenas, Buen Fin o lanzamientos), con respaldos automáticos y protección de datos.",
-          takeaway: "Tranquilidad total y disponibilidad garantizada"
+          theme: "butter",
+          quote: "\"Nuestro equipo necesita flujos de IA que realmente lleguen a producción.\"",
+          metric: "Agentic SDLC",
+          context: "Plataformas de desarrollo con IA y tooling MCP",
+          body: "Creé skills de ingeniería con IA, automatización SDLC en Coforge y el CLI + servidor MCP de AakPay MX para integración autónoma con agentes."
         }
       ]
     },
-    howIWork: {
-      eyebrow: "02 • PROCESO & COLABORACIÓN",
-      title: "Un Proceso Claro y Modelos de Colaboración Flexibles",
-      subtitle: "La tecnología debe resolver dolores de cabeza en tu negocio, no crear otros nuevos. Así trabajamos juntos desde el primer día:",
-      steps: [
+    experience: {
+      heading: "Dónde lo he logrado",
+      rows: [
         {
-          num: "01",
-          icon: "chat",
-          title: "Diagnóstico y Necesidades Reales",
-          desc: "Nos reunimos (videollamada o café) para entender exactamente dónde pierdes tiempo, qué cuellos de botella tienes y cuál es tu meta de ventas. Cero tecnicismos confusos, solo objetivos de negocio."
+          company: "Coforge",
+          meta: "Lead Software Engineer · 2021–Presente",
+          summary: "Más de 5,000 terminales IoT diarias con 99.995% de disponibilidad, 2FA biométrico con FaceID peer-to-peer, despliegues en Kubernetes sin caídas y flujos Agentic AI para desarrollo."
         },
         {
-          num: "02",
-          icon: "plan",
-          title: "Propuesta y Solución a la Medida",
-          desc: "Diseño una propuesta clara con las herramientas precisas que requiere tu negocio. Tienes total claridad en alcances, tiempos y el formato de colaboración que mejor se adapta a tu presupuesto."
+          company: "Anexinet & Hatch Startups",
+          meta: "Arquitecto de Software · 2018–2021",
+          summary: "Modernización de monolitos a Kubernetes en la nube y plataformas AWS/Terraform desde cero para productos HealthTech e InsurTech de alto cumplimiento."
         },
         {
-          num: "03",
-          icon: "launch",
-          title: "Construcción, Entrega y Acompañamiento",
-          desc: "Desarrollo y pongo en marcha tu plataforma con pruebas rigurosas, capacito a tu equipo para que sea muy fácil de operar y te brindo soporte continuo para asegurar que funcione sin fallas."
+          company: "Unosquare",
+          meta: "Senior Mobile Systems Engineer · 2014–2018",
+          summary: "Ingeniería de boletaje móvil para Chicago Transit Ventra/CTA con más de 5M de usuarios diarios e integración de Apple Pay de primera generación."
         }
       ],
-      modelsEyebrow: "MODELOS DE COLABORACIÓN FLEXIBLES",
-      modelsTitle: "Me Adapto a Tu Forma de Trabajar, No al Revés",
-      modelsSubtitle: "Ya sea que requieras una solución completa llave en mano, capacidad técnica dedicada o asesoría puntual, elegimos el esquema que más te convenga:",
-      models: [
-        {
-          id: "model_project",
-          icon: "target",
-          badge: "Por Proyecto",
-          title: "Alcance y Entregables Definidos",
-          desc: "Ideal si tienes un sistema, aplicación web o automatización específica por construir, con entregables claros, hitos establecidos y calendario predecible."
-        },
-        {
-          id: "model_contract",
-          icon: "briefcase",
-          badge: "Por Contrato (Contractor)",
-          title: "Capacidad Técnica Senior Dedicada",
-          desc: "Acompañamiento continuo (semanal o mensual) como ingeniero senior full-stack para startups o empresas que buscan acelerar entregas sin frenos."
-        },
-        {
-          id: "model_advisory",
-          icon: "clock",
-          badge: "Por Hora & Asesoría",
-          title: "Consultoría y Resolución Rápida",
-          desc: "Bolsa de horas flexible para resolver cuellos de botella urgentes, auditar sistemas existentes o definir la mejor estrategia tecnológica para tu negocio."
-        }
-      ]
+      earlierLabel: "Antes:",
+      earlierList: "ITexico, Universidad De La Salle Bajío, HDI Seguros",
+      cvLink: "Ver CV Técnico Completo →",
+      pdfLink: "Descargar PDF"
     },
-    techCard: {
-      eyebrow: "03 • LÍDERES TÉCNICOS & HR",
-      title: "¿Buscas especificaciones técnicas detalladas o mi CV completo?",
-      desc: "Para directores de tecnología, líderes técnicos y reclutadores: consulta el desglose de arquitectura (TypeScript, Kubernetes en AWS EKS, Stack ELK, Terraform IaC, biometría 2FA) o descarga el CV en PDF listo para imprimir.",
-      btn: "Ver CV Técnico & Arquitectura →",
-      pdfBtn: "Descargar PDF"
-    },
-    contact: {
-      eyebrow: "04 • CONTACTO DIRECTO",
-      title: "¿Tienes un Proyecto en Mente? Hablemos.",
-      subtitle: "Ya sea que necesites una aplicación web a la medida, automatizaciones con IA o capacidad técnica senior por proyecto o contrato, estoy a tus órdenes. Conversemos directamente abajo:",
-      whatsappBtn: "Chatear Directamente por WhatsApp",
-      whatsappSub: "Respuesta más rápida • Ideal para consultas inmediatas y alcance de proyectos",
-      cards: {
-        whatsapp: {
-          label: "WhatsApp",
-          value: "+52 476 728 0600",
-          tag: "Respuesta Inmediata",
-          prefilled: "Hola Reymundo, vi tu portafolio y me gustaría platicar sobre una colaboración / proyecto..."
-        },
-        email: {
-          label: "Correo Directo",
-          value: "me@reymundolopez.com",
-          tag: "Propuestas & Consultas"
-        },
-        linkedin: {
-          label: "LinkedIn",
-          value: "linkedin.com/in/reymundolopez",
-          tag: "Red Profesional"
-        },
-        github: {
-          label: "GitHub",
-          value: "github.com/reymundolopez",
-          tag: "Código & Repositorios"
-        }
+    workWithMe: {
+      heading: "Dos formas de trabajar conmigo",
+      fullTime: {
+        eyebrow: "Tiempo completo / Integrado",
+        title: "Unirme a tu equipo",
+        subtitle: "Lead / Staff Engineer o Arquitecto de Sistemas integrado directamente en tu equipo de ingeniería.",
+        bullets: [
+          "Liderar la arquitectura de sistemas, nube e IA de punta a punta",
+          "Entregar plataformas confiables sin deuda técnica frágil",
+          "Destrabar pipelines de entrega y elevar la ejecución senior"
+        ],
+        cta: "Platicar sobre un rol",
+        mailSubject: "Rol Full-Time / Lead Engineer — Reymundo López",
+        mailBody: "Hola Reymundo,\n\nBuscamos un Lead / Staff Engineer o Arquitecto de Sistemas. Te comparto los detalles del rol:"
+      },
+      consulting: {
+        eyebrow: "Consultoría / Proyecto Acotado",
+        title: "Resolver un problema complejo",
+        subtitle: "Desarrollo de producto acotado, integración de IA/MCP o rescate de arquitectura.",
+        bullets: [
+          "Llevar un producto de IA, fintech o web de cero a producción",
+          "Construir servidores MCP, CLIs y flujos con agentes a la medida",
+          "Rescatar monolitos legados, Kubernetes o cuellos de botella críticos"
+        ],
+        cta: "Consultar disponibilidad",
+        mailSubject: "Consulta de Consultoría / Proyecto — Reymundo López",
+        mailBody: "Hola Reymundo,\n\nTenemos un proyecto acotado o reto de arquitectura en el que nos gustaría colaborar:"
       }
     },
-    footer: {
-      tagline: "Reymundo López — Consultor de Software Senior & Desarrollador Full-Stack.",
-      location: "México • Proyectos locales y remotos para todo el mundo",
-      copyright: "© 2025 Reymundo López. Claro, confiable y enfocado en resultados de negocio."
+    contact: {
+      heading: "Cuéntame qué estás construyendo.",
+      availability: "Disponible para roles Staff/Lead y consultoría selectiva. Remoto desde México en horario Central de EE. UU.",
+      whatsapp: {
+        label: "WhatsApp",
+        value: "+52 476 728 0600"
+      },
+      email: {
+        label: "Correo",
+        value: "me@reymundolopez.com"
+      },
+      linkedin: {
+        label: "LinkedIn",
+        value: "Reymundo López"
+      },
+      github: {
+        label: "GitHub",
+        value: "@reymundolopez"
+      }
     }
   }
 };
