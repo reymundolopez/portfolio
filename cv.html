@@ -28,16 +28,16 @@
 
       <div class="flex flex-wrap items-center gap-2 sm:gap-3">
         <!-- Bilingual EN / ES Toggle -->
-        <div class="inline-flex items-center p-1 rounded-full bg-[#f4f4f2] border border-[#e4e4e7] text-xs font-medium" role="group" aria-label="Language switch">
-          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-full bg-white text-[#0c0c0e] font-semibold shadow-sm transition-all cursor-pointer" data-lang-btn="en" aria-pressed="true">EN</button>
-          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-full text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer" data-lang-btn="es" aria-pressed="false">ES</button>
+        <div class="inline-flex items-center p-0.5 rounded-[4px] bg-[#f4f4f2] border border-[#e4e4e7] text-xs font-mono" role="group" aria-label="Language switch">
+          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-[3px] bg-white text-[#0c0c0e] font-semibold border border-[#e4e4e7]/80 transition-all cursor-pointer" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-[3px] text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer" data-lang-btn="es" aria-pressed="false">ES</button>
         </div>
 
         <!-- Primary Print / Save ATS PDF Button -->
         <button
           type="button"
           id="cv-print-btn"
-          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-[#0f766e] hover:bg-[#115e59] text-white text-xs sm:text-sm font-medium transition-colors cursor-pointer"
+          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-[#0f766e] hover:bg-[#115e59] text-white text-xs sm:text-sm font-medium transition-colors cursor-pointer"
         >
           <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
@@ -51,7 +51,7 @@
           download="Reymundo_Lopez_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-white hover:border-[#0c0c0e] text-[#0c0c0e] border border-[#e4e4e7] text-xs sm:text-sm font-medium transition-colors"
+          class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-md bg-white hover:border-[#0c0c0e] text-[#0c0c0e] border border-[#e4e4e7] text-xs sm:text-sm font-medium transition-colors"
         >
           <span id="cv-static-pdf-text">Static PDF</span>
         </a>

@@ -24,9 +24,9 @@ function updateToggleButtons() {
     const isActive = btn.getAttribute('data-lang-btn') === currentLang;
     btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     if (isActive) {
-      btn.className = 'lang-btn px-2.5 py-1 rounded-full bg-white text-[#0c0c0e] font-semibold shadow-sm transition-all cursor-pointer';
+      btn.className = 'lang-btn px-2.5 py-1 rounded-[3px] bg-white text-[#0c0c0e] font-semibold border border-[#e4e4e7]/80 transition-all cursor-pointer';
     } else {
-      btn.className = 'lang-btn px-2.5 py-1 rounded-full text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer';
+      btn.className = 'lang-btn px-2.5 py-1 rounded-[3px] text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer';
     }
   });
 }
@@ -46,11 +46,11 @@ function setAakPayTab(tabKey) {
     bizBtn.setAttribute('aria-selected', isBiz ? 'true' : 'false');
     devBtn.setAttribute('aria-selected', isBiz ? 'false' : 'true');
     bizBtn.className = isBiz
-      ? 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer bg-white text-[#0c0c0e]'
-      : 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer text-white/75 hover:text-white';
+      ? 'aakpay-tab px-3.5 py-2 rounded-[3px] text-xs font-medium transition-colors cursor-pointer bg-white text-[#0c0c0e]'
+      : 'aakpay-tab px-3.5 py-2 rounded-[3px] text-xs font-medium transition-colors cursor-pointer text-white/75 hover:text-white';
     devBtn.className = !isBiz
-      ? 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer bg-white text-[#0c0c0e]'
-      : 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer text-white/75 hover:text-white';
+      ? 'aakpay-tab px-3.5 py-2 rounded-[3px] text-xs font-medium transition-colors cursor-pointer bg-white text-[#0c0c0e]'
+      : 'aakpay-tab px-3.5 py-2 rounded-[3px] text-xs font-medium transition-colors cursor-pointer text-white/75 hover:text-white';
   }
 
   if (bizPanel && devPanel) {

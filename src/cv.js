@@ -96,9 +96,9 @@ function updateToggleButtons() {
     const isActive = btn.getAttribute('data-lang-btn') === currentLang;
     btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     if (isActive) {
-      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-full bg-white text-[#0c0c0e] font-semibold shadow-sm transition-all cursor-pointer';
+      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-[3px] bg-white text-[#0c0c0e] font-semibold border border-[#e4e4e7]/80 transition-all cursor-pointer';
     } else {
-      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-full text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer';
+      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-[3px] text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer';
     }
   });
 }
