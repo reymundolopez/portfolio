@@ -10,74 +10,93 @@
   }
 
   body {
-    background-color: #fbf8f5;
-    color: #1a1816;
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  }
-
-  body.portfolio-a {
-    background-color: #ffffff;
-    color: #14162b;
+    background-color: #fafaf9;
+    color: #0c0c0e;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
     overflow-x: clip;
   }
 
-  body.portfolio-a ::selection {
-    background-color: rgba(79, 70, 229, 0.16);
-    color: #14162b;
-  }
-
   ::selection {
-    background-color: rgba(192, 92, 42, 0.2);
-    color: #1a1816;
+    background-color: rgba(15, 118, 110, 0.16);
+    color: #0c0c0e;
   }
 
   :focus-visible {
-    outline: 2px solid #4f46e5;
+    outline: 2px solid #0f766e;
     outline-offset: 2px;
   }
 }
 
-.font-serif-headline {
-  font-family: 'Newsreader', Georgia, serif;
-  letter-spacing: -0.02em;
+.font-editorial-italic {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
 }
 
-/* Direction A fluid display typography & tracking */
-.display-h1 {
-  font-size: clamp(2.35rem, 1.35rem + 4.3vw, 4.35rem);
-  line-height: 1.03;
-  letter-spacing: -0.045em;
-  font-weight: 800;
-}
-
-.display-h2 {
-  font-size: clamp(1.95rem, 1.3rem + 2.4vw, 3.05rem);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  font-weight: 800;
-}
-
-.display-banner-h2 {
-  font-size: clamp(2.15rem, 1.3rem + 3.2vw, 3.65rem);
+/* Swiss Architect fluid display scale */
+.swiss-h1 {
+  font-size: clamp(2.35rem, 1.35rem + 4.2vw, 4.35rem);
   line-height: 1.04;
   letter-spacing: -0.035em;
-  font-weight: 800;
+  font-weight: 700;
 }
 
-.display-metric {
-  font-size: clamp(2.25rem, 1.65rem + 2.2vw, 3.35rem);
-  line-height: 1.02;
-  letter-spacing: -0.04em;
-  font-weight: 800;
+.swiss-h2 {
+  font-size: clamp(1.75rem, 1.25rem + 2vw, 2.55rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  font-weight: 700;
 }
 
-/* Proof card hover lift */
-.proof-card {
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+.swiss-closing-h2 {
+  font-size: clamp(2.05rem, 1.3rem + 3vw, 3.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  font-weight: 700;
 }
 
-.proof-card:hover {
-  transform: translateY(-2px);
+.swiss-metric {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: clamp(1.85rem, 1.4rem + 1.8vw, 2.65rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+}
+
+.swiss-strip-metric {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.85rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+}
+
+/* Subtle top hairline accent on hover for track record cards */
+.track-card {
+  position: relative;
+  transition: border-color 0.2s ease, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.track-card::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  height: 2px;
+  background-color: #0f766e;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.track-card:hover {
+  border-color: #0f766e;
+  transform: translateY(-1px);
+}
+
+.track-card:hover::before {
+  opacity: 1;
 }
 
 /* Native <dialog> mobile navigation sheet */
@@ -89,14 +108,14 @@ dialog.mobile-sheet {
   height: 100dvh;
   max-height: 100dvh;
   border: 0;
-  border-left: 1px solid #e6e6ef;
-  background-color: #ffffff;
-  color: #14162b;
-  box-shadow: -12px 0 36px rgba(20, 22, 43, 0.12);
+  border-left: 1px solid #e4e4e7;
+  background-color: #fafaf9;
+  color: #0c0c0e;
+  box-shadow: -12px 0 36px rgba(12, 12, 14, 0.12);
 }
 
 dialog.mobile-sheet::backdrop {
-  background-color: rgba(20, 22, 43, 0.38);
+  background-color: rgba(12, 12, 14, 0.38);
   backdrop-filter: blur(4px);
 }
 
@@ -104,29 +123,13 @@ dialog.mobile-sheet::backdrop {
   html {
     scroll-behavior: auto;
   }
-  .proof-card {
+  .track-card,
+  .track-card::before {
     transition: none;
   }
 }
 
-/* Custom scrollbar for non-Direction-A pages if any */
-body:not(.portfolio-a) ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-/* Direction A CV page & strict ATS @media print stylesheet */
-body.cv-page {
-  background-color: #ffffff;
-  color: #14162b;
-  overflow-x: clip;
-}
-
-body.cv-page ::selection {
-  background-color: rgba(79, 70, 229, 0.16);
-  color: #14162b;
-}
-
+/* Strict ATS @media print stylesheet for /cv.html */
 @page {
   size: letter;
   margin: 0.55in 0.6in;
@@ -145,6 +148,12 @@ body.cv-page ::selection {
     line-height: 1.38 !important;
     padding: 0 !important;
     margin: 0 !important;
+  }
+
+  .cv-shell {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
   }
 
   .cv-document {

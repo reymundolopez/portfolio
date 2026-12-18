@@ -3,44 +3,44 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="theme-color" content="#ffffff"/>
+  <meta name="theme-color" content="#fafaf9"/>
   <title>Reymundo López — Technical CV | Lead Software Engineer &amp; Systems Architect</title>
   <meta id="cv-meta-description" name="description" content="ATS-friendly Technical CV of Reymundo López — Lead Software Engineer &amp; Systems Architect with 15+ years of experience."/>
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 
   <link rel="stylesheet" href="/src/styles/main.css"/>
 </head>
-<body class="cv-page bg-white text-[#14162b] min-h-screen antialiased">
+<body class="cv-page bg-[#fafaf9] text-[#0c0c0e] min-h-screen antialiased">
 
   <!-- TOP ACTION BAR (Hidden in Print / ATS PDF Export) -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#e6e6ef] no-print">
+  <header class="sticky top-0 z-40 bg-[#fafaf9]/95 backdrop-blur-md border-b border-[#e4e4e7] no-print">
     <div class="max-w-4xl mx-auto px-5 sm:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
-      <a href="/" class="inline-flex items-center gap-2 text-sm font-semibold text-[#474a63] hover:text-[#14162b] transition-colors py-1">
+      <a href="/" class="inline-flex items-center gap-2 text-sm font-medium text-[#52525b] hover:text-[#0c0c0e] transition-colors py-1">
         <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
         </svg>
         <span id="cv-back-link">Back to Portfolio</span>
       </a>
 
       <div class="flex flex-wrap items-center gap-2 sm:gap-3">
         <!-- Bilingual EN / ES Toggle -->
-        <div class="inline-flex items-center p-1 rounded-full bg-[#f0f0f7] border border-[#e6e6ef] text-xs font-semibold" role="group" aria-label="Language switch">
-          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-full bg-white text-[#4f46e5] font-bold shadow-sm transition-all cursor-pointer" data-lang-btn="en" aria-pressed="true">EN</button>
-          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-full text-[#474a63] hover:text-[#14162b] font-semibold transition-all cursor-pointer" data-lang-btn="es" aria-pressed="false">ES</button>
+        <div class="inline-flex items-center p-1 rounded-full bg-[#f4f4f2] border border-[#e4e4e7] text-xs font-medium" role="group" aria-label="Language switch">
+          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-full bg-white text-[#0c0c0e] font-semibold shadow-sm transition-all cursor-pointer" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="cv-lang-btn px-2.5 py-1 rounded-full text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer" data-lang-btn="es" aria-pressed="false">ES</button>
         </div>
 
         <!-- Primary Print / Save ATS PDF Button -->
         <button
           type="button"
           id="cv-print-btn"
-          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#4f46e5] hover:bg-[#4338ca] text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer shadow-sm"
+          class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-[#0f766e] hover:bg-[#115e59] text-white text-xs sm:text-sm font-medium transition-colors cursor-pointer"
         >
           <svg class="w-4 h-4 shrink-0" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
           </svg>
           <span id="cv-print-btn-text">Print / Save ATS PDF</span>
         </button>
@@ -51,7 +51,7 @@
           download="Reymundo_Lopez_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#f0f0f7] hover:bg-[#e6e6ef] text-[#14162b] text-xs sm:text-sm font-semibold transition-colors"
+          class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-white hover:border-[#0c0c0e] text-[#0c0c0e] border border-[#e4e4e7] text-xs sm:text-sm font-medium transition-colors"
         >
           <span id="cv-static-pdf-text">Static PDF</span>
         </a>
@@ -60,124 +60,126 @@
   </header>
 
   <!-- SINGLE-COLUMN LINEAR ATS RESUME DOCUMENT -->
-  <main class="cv-document max-w-4xl mx-auto px-5 sm:px-8 py-8 sm:py-12">
+  <div class="cv-shell max-w-4xl mx-auto px-4 sm:px-8 py-6 sm:py-10">
+    <main class="cv-document bg-white border border-[#e4e4e7] rounded-2xl px-5 sm:px-10 py-7 sm:py-11">
 
-    <!-- RESUME HEADER -->
-    <header class="pb-6 mb-7 border-b border-[#e6e6ef]">
-      <h1 id="cv-name" class="text-3xl sm:text-4xl font-extrabold tracking-[-0.035em] text-[#14162b] leading-tight">
-        Reymundo López
-      </h1>
-      <p id="cv-role" class="text-base sm:text-lg font-bold text-[#33308f] mt-1.5">
-        Lead Software Engineer &amp; Systems Architect
-      </p>
-      <p class="text-xs sm:text-sm text-[#474a63] mt-3 leading-relaxed">
-        <span id="cv-contact-location">Mexico (US Central Time)</span>
-        <span aria-hidden="true"> | </span>
-        <a href="mailto:me@reymundolopez.com" class="text-[#14162b] font-medium hover:text-[#4f46e5] transition-colors">me@reymundolopez.com</a>
-        <span aria-hidden="true"> | </span>
-        <a href="tel:+524767280600" class="text-[#14162b] font-medium hover:text-[#4f46e5] transition-colors whitespace-nowrap">+52 476 728 0600</a>
-        <span aria-hidden="true"> | </span>
-        <a href="https://reymundolopez.com" class="text-[#14162b] font-medium hover:text-[#4f46e5] transition-colors">reymundolopez.com</a>
-        <span aria-hidden="true"> | </span>
-        <a href="https://linkedin.com/in/reymundolopez" target="_blank" rel="noopener noreferrer" class="text-[#14162b] font-medium hover:text-[#4f46e5] transition-colors">linkedin.com/in/reymundolopez</a>
-        <span aria-hidden="true"> | </span>
-        <a href="https://github.com/reymundolopez" target="_blank" rel="noopener noreferrer" class="text-[#14162b] font-medium hover:text-[#4f46e5] transition-colors">github.com/reymundolopez</a>
-      </p>
-    </header>
+      <!-- RESUME HEADER -->
+      <header class="pb-6 mb-7 border-b border-[#e4e4e7]">
+        <h1 id="cv-name" class="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-[#0c0c0e] leading-tight">
+          Reymundo López
+        </h1>
+        <p id="cv-role" class="text-base sm:text-lg font-semibold text-[#0f766e] mt-1.5">
+          Lead Software Engineer &amp; Systems Architect
+        </p>
+        <p class="text-xs sm:text-sm text-[#52525b] mt-3 leading-relaxed font-mono">
+          <span id="cv-contact-location">Mexico (US Central Time)</span>
+          <span aria-hidden="true"> | </span>
+          <a href="mailto:me@reymundolopez.com" class="text-[#0c0c0e] hover:text-[#0f766e] transition-colors">me@reymundolopez.com</a>
+          <span aria-hidden="true"> | </span>
+          <a href="tel:+524767280600" class="text-[#0c0c0e] hover:text-[#0f766e] transition-colors whitespace-nowrap">+52 476 728 0600</a>
+          <span aria-hidden="true"> | </span>
+          <a href="https://reymundolopez.com" class="text-[#0c0c0e] hover:text-[#0f766e] transition-colors">reymundolopez.com</a>
+          <span aria-hidden="true"> | </span>
+          <a href="https://linkedin.com/in/reymundolopez" target="_blank" rel="noopener noreferrer" class="text-[#0c0c0e] hover:text-[#0f766e] transition-colors">linkedin.com/in/reymundolopez</a>
+          <span aria-hidden="true"> | </span>
+          <a href="https://github.com/reymundolopez" target="_blank" rel="noopener noreferrer" class="text-[#0c0c0e] hover:text-[#0f766e] transition-colors">github.com/reymundolopez</a>
+        </p>
+      </header>
 
-    <!-- PROFESSIONAL SUMMARY -->
-    <section class="mb-8">
-      <h2 id="cv-summary-title" class="text-xs font-extrabold uppercase tracking-[0.08em] text-[#33308f] pb-2 mb-3 border-b border-[#e6e6ef]">
-        Professional Summary
-      </h2>
-      <p id="cv-summary-text" class="text-sm sm:text-[15px] text-[#474a63] leading-relaxed">
-        Lead Software Engineer and Systems Architect with 15+ years of experience designing high-throughput backend services, enterprise cloud platforms, and distributed systems. Pragmatic systems designer specialized in bidirectional architectural migrations—evaluating organizational scale and operational cost to transition cleanly between microservices and modular monoliths. Proven track record architecting critical infrastructure supporting 5,000+ active enterprise IoT devices daily at 99.995% uptime, implementing biometric 2FA authentication subsystems, scaling mass-transit platforms to 5M+ daily riders, and shipping production AI developer tooling and MCP servers.
-      </p>
-    </section>
+      <!-- PROFESSIONAL SUMMARY -->
+      <section class="mb-8">
+        <h2 id="cv-summary-title" class="font-mono text-xs font-medium uppercase tracking-[0.08em] text-[#0f766e] pb-2 mb-3 border-b border-[#e4e4e7]">
+          Professional Summary
+        </h2>
+        <p id="cv-summary-text" class="text-sm sm:text-[15px] text-[#52525b] leading-relaxed">
+          Lead Software Engineer and Systems Architect with 15+ years of experience designing high-throughput backend services, enterprise cloud platforms, and distributed systems. Pragmatic systems designer specialized in bidirectional architectural migrations—evaluating organizational scale and operational cost to transition cleanly between microservices and modular monoliths. Proven track record architecting critical infrastructure supporting 5,000+ active enterprise IoT devices daily at 99.995% uptime, implementing biometric 2FA authentication subsystems, scaling mass-transit platforms to 5M+ daily riders, and shipping production AI developer tooling and MCP servers.
+        </p>
+      </section>
 
-    <!-- TECHNICAL SKILLS -->
-    <section class="mb-8">
-      <h2 id="cv-skills-title" class="text-xs font-extrabold uppercase tracking-[0.08em] text-[#33308f] pb-2 mb-3 border-b border-[#e6e6ef]">
-        Technical Skills
-      </h2>
-      <ul id="cv-skills-list" class="space-y-2">
-        <li class="text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed">
-          <strong class="font-bold text-[#14162b]">Architecture &amp; System Design: </strong>Distributed Systems, Microservices, Modular Monoliths, Bidirectional Architectural Migrations, High-Throughput RESTful APIs, Biometric 2FA Authentication, Event-Driven Systems
-        </li>
-        <li class="text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed">
-          <strong class="font-bold text-[#14162b]">Languages &amp; Backend: </strong>JavaScript (ES6+), TypeScript, Node.js, Express.js, Swift, Objective-C, Java, PHP, C, HTML5, CSS3, SQL
-        </li>
-        <li class="text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed">
-          <strong class="font-bold text-[#14162b]">Cloud, DevOps &amp; Security: </strong>Kubernetes (K8s), Docker, CI/CD (GitHub Actions), AWS (EC2, Lambda, S3, RDS), Terraform, HashiCorp Vault, Private Docker &amp; NPM Registries, Firebase, Nginx, Linux/Ubuntu
-        </li>
-        <li class="text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed">
-          <strong class="font-bold text-[#14162b]">Data, Observability &amp; AI Tooling: </strong>Elastic Stack (ELK: Elasticsearch, Logstash, Kibana), PostgreSQL, MySQL, MongoDB, Redis, Enterprise ETL, Model Context Protocol (MCP), CLI Tooling, Agentic AI Workflows, SDLC Automation
-        </li>
-      </ul>
-    </section>
+      <!-- TECHNICAL SKILLS -->
+      <section class="mb-8">
+        <h2 id="cv-skills-title" class="font-mono text-xs font-medium uppercase tracking-[0.08em] text-[#0f766e] pb-2 mb-3 border-b border-[#e4e4e7]">
+          Technical Skills
+        </h2>
+        <ul id="cv-skills-list" class="space-y-2">
+          <li class="text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed">
+            <strong class="font-semibold text-[#0c0c0e]">Architecture &amp; System Design: </strong>Distributed Systems, Microservices, Modular Monoliths, Bidirectional Architectural Migrations, High-Throughput RESTful APIs, Biometric 2FA Authentication, Event-Driven Systems
+          </li>
+          <li class="text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed">
+            <strong class="font-semibold text-[#0c0c0e]">Languages &amp; Backend: </strong>JavaScript (ES6+), TypeScript, Node.js, Express.js, Swift, Objective-C, Java, PHP, C, HTML5, CSS3, SQL
+          </li>
+          <li class="text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed">
+            <strong class="font-semibold text-[#0c0c0e]">Cloud, DevOps &amp; Security: </strong>Kubernetes (K8s), Docker, CI/CD (GitHub Actions), AWS (EC2, Lambda, S3, RDS), Terraform, HashiCorp Vault, Private Docker &amp; NPM Registries, Firebase, Nginx, Linux/Ubuntu
+          </li>
+          <li class="text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed">
+            <strong class="font-semibold text-[#0c0c0e]">Data, Observability &amp; AI Tooling: </strong>Elastic Stack (ELK: Elasticsearch, Logstash, Kibana), PostgreSQL, MySQL, MongoDB, Redis, Enterprise ETL, Model Context Protocol (MCP), CLI Tooling, Agentic AI Workflows, SDLC Automation
+          </li>
+        </ul>
+      </section>
 
-    <!-- PROFESSIONAL EXPERIENCE -->
-    <section class="mb-8">
-      <h2 id="cv-exp-title" class="text-xs font-extrabold uppercase tracking-[0.08em] text-[#33308f] pb-2 mb-4 border-b border-[#e6e6ef]">
-        Professional Experience
-      </h2>
-      <div id="cv-experience-list" class="space-y-5">
-        <article class="cv-role pt-5 first:pt-0 border-t border-[#e6e6ef] first:border-t-0">
-          <h3 class="text-[15px] sm:text-base font-bold text-[#14162b] leading-snug">
-            Lead Software Engineer — Coforge (formerly Encora Inc.) | Dec 2021 – Present | Remote
-          </h3>
-          <p class="text-xs sm:text-[13px] font-semibold text-[#33308f] mt-1 mb-2.5">
-            Enterprise IoT Hardware Fleet &amp; Security Infrastructure
-          </p>
-          <ul class="list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed marker:text-[#4f46e5]">
-            <li><strong class="font-semibold text-[#14162b]">Enterprise Device Scale (5,000+ Daily Devices): </strong>Architect and maintain core APIs and backend subsystems powering 5,000+ active enterprise client IoT terminals daily at 99.995% uptime.</li>
-            <li><strong class="font-semibold text-[#14162b]">Biometric 2FA Authentication Subsystem: </strong>Designed and implemented a multi-factor authentication (2FA) mechanism leveraging native FaceID and peer-to-peer verification flows, eliminating dependence on third-party authenticator apps.</li>
-            <li><strong class="font-semibold text-[#14162b]">Internal Developer Tooling &amp; AI Skills: </strong>Built and deployed custom AI-assisted development skills and automated workflows, standardizing business logic execution and eliminating repetitive engineering overhead.</li>
-            <li><strong class="font-semibold text-[#14162b]">Full-Lifecycle SDLC Traceability: </strong>Automated end-to-end SDLC tracking linking issue creation directly to Git branching strategies, commit conventions, PR templates, and CI/CD validation gates.</li>
-            <li><strong class="font-semibold text-[#14162b]">Enterprise CI/CD &amp; Security Pipelines: </strong>Architected automated build and deployment pipelines integrating HashiCorp Vault secrets management, private Docker registries, internal NPM package registries, and enterprise SSO.</li>
-            <li><strong class="font-semibold text-[#14162b]">Kubernetes Orchestration &amp; Observability: </strong>Containerized full-stack services with Docker for zero-downtime Kubernetes (K8s) deployments and deployed Elastic Stack (ELK) for centralized telemetry and proactive monitoring.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+      <!-- PROFESSIONAL EXPERIENCE -->
+      <section class="mb-8">
+        <h2 id="cv-exp-title" class="font-mono text-xs font-medium uppercase tracking-[0.08em] text-[#0f766e] pb-2 mb-4 border-b border-[#e4e4e7]">
+          Professional Experience
+        </h2>
+        <div id="cv-experience-list" class="space-y-5">
+          <article class="cv-role pt-5 first:pt-0 border-t border-[#e4e4e7] first:border-t-0">
+            <h3 class="text-[15px] sm:text-base font-bold text-[#0c0c0e] leading-snug">
+              Lead Software Engineer — Coforge (formerly Encora Inc.) | Dec 2021 – Present | Remote
+            </h3>
+            <p class="font-mono text-xs text-[#0f766e] mt-1 mb-2.5">
+              Enterprise IoT Hardware Fleet &amp; Security Infrastructure
+            </p>
+            <ul class="list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed marker:text-[#0f766e]">
+              <li><strong class="font-semibold text-[#0c0c0e]">Enterprise Device Scale (5,000+ Daily Devices): </strong>Architect and maintain core APIs and backend subsystems powering 5,000+ active enterprise client IoT terminals daily at 99.995% uptime.</li>
+              <li><strong class="font-semibold text-[#0c0c0e]">Biometric 2FA Authentication Subsystem: </strong>Designed and implemented a multi-factor authentication (2FA) mechanism leveraging native FaceID and peer-to-peer verification flows, eliminating dependence on third-party authenticator apps.</li>
+              <li><strong class="font-semibold text-[#0c0c0e]">Internal Developer Tooling &amp; AI Skills: </strong>Built and deployed custom AI-assisted development skills and automated workflows, standardizing business logic execution and eliminating repetitive engineering overhead.</li>
+              <li><strong class="font-semibold text-[#0c0c0e]">Full-Lifecycle SDLC Traceability: </strong>Automated end-to-end SDLC tracking linking issue creation directly to Git branching strategies, commit conventions, PR templates, and CI/CD validation gates.</li>
+              <li><strong class="font-semibold text-[#0c0c0e]">Enterprise CI/CD &amp; Security Pipelines: </strong>Architected automated build and deployment pipelines integrating HashiCorp Vault secrets management, private Docker registries, internal NPM package registries, and enterprise SSO.</li>
+              <li><strong class="font-semibold text-[#0c0c0e]">Kubernetes Orchestration &amp; Observability: </strong>Containerized full-stack services with Docker for zero-downtime Kubernetes (K8s) deployments and deployed Elastic Stack (ELK) for centralized telemetry and proactive monitoring.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-    <!-- SELECTED PROJECTS -->
-    <section class="mb-8">
-      <h2 id="cv-projects-title" class="text-xs font-extrabold uppercase tracking-[0.08em] text-[#33308f] pb-2 mb-4 border-b border-[#e6e6ef]">
-        Selected Projects
-      </h2>
-      <div id="cv-projects-list" class="space-y-5">
-        <article class="cv-role pt-5 first:pt-0 border-t border-[#e6e6ef] first:border-t-0">
-          <h3 class="text-[15px] sm:text-base font-bold text-[#14162b] leading-snug">
-            AakPay MX — Creator &amp; Lead Systems Architect | Hackatón México (pey, SpaceX Super Intelligence, AI Builders México)
-          </h3>
-          <p class="text-xs sm:text-[13px] font-semibold text-[#33308f] mt-1 mb-2.5">
-            Zero-Fee CoDi Payment Platform &amp; MCP Server for AI Agents (aakpaymx.reymundolopez.com)
-          </p>
-          <ul class="list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed marker:text-[#4f46e5]">
-            <li><strong class="font-semibold text-[#14162b]">Zero-Fee CoDi Payments: </strong>Built a live payment platform allowing businesses and individuals in Mexico to pay or collect via CoDi using only a phone number—with zero app install and zero transaction fees.</li>
-            <li><strong class="font-semibold text-[#14162b]">Business Payment Workflows: </strong>Implemented instant CoDi payment links, direct batch payouts, cash-on-delivery (COD) collection, and employee expense request workflows.</li>
-            <li><strong class="font-semibold text-[#14162b]">AI Agent Integration (CLI + MCP Server): </strong>Engineered a native CLI and Model Context Protocol (MCP) server so LLMs and AI coding agents integrate AakPay MX payment capabilities into codebases autonomously.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+      <!-- SELECTED PROJECTS -->
+      <section class="mb-8">
+        <h2 id="cv-projects-title" class="font-mono text-xs font-medium uppercase tracking-[0.08em] text-[#0f766e] pb-2 mb-4 border-b border-[#e4e4e7]">
+          Selected Projects
+        </h2>
+        <div id="cv-projects-list" class="space-y-5">
+          <article class="cv-role pt-5 first:pt-0 border-t border-[#e4e4e7] first:border-t-0">
+            <h3 class="text-[15px] sm:text-base font-bold text-[#0c0c0e] leading-snug">
+              AakPay MX — Creator &amp; Lead Systems Architect | Hackatón México (pey, SpaceX Super Intelligence, AI Builders México)
+            </h3>
+            <p class="font-mono text-xs text-[#0f766e] mt-1 mb-2.5">
+              Zero-Fee CoDi Payment Platform &amp; MCP Server for AI Agents (aakpaymx.reymundolopez.com)
+            </p>
+            <ul class="list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed marker:text-[#0f766e]">
+              <li><strong class="font-semibold text-[#0c0c0e]">Zero-Fee CoDi Payments: </strong>Built a live payment platform allowing businesses and individuals in Mexico to pay or collect via CoDi using only a phone number—with zero app install and zero transaction fees.</li>
+              <li><strong class="font-semibold text-[#0c0c0e]">Business Payment Workflows: </strong>Implemented instant CoDi payment links, direct batch payouts, cash-on-delivery (COD) collection, and employee expense request workflows.</li>
+              <li><strong class="font-semibold text-[#0c0c0e]">AI Agent Integration (CLI + MCP Server): </strong>Engineered a native CLI and Model Context Protocol (MCP) server so LLMs and AI coding agents integrate AakPay MX payment capabilities into codebases autonomously.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-    <!-- EDUCATION & CERTIFICATIONS -->
-    <section>
-      <h2 id="cv-edu-title" class="text-xs font-extrabold uppercase tracking-[0.08em] text-[#33308f] pb-2 mb-3 border-b border-[#e6e6ef]">
-        Education &amp; Certifications
-      </h2>
-      <ul id="cv-edu-list" class="list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed marker:text-[#4f46e5]">
-        <li><strong class="font-semibold text-[#14162b]">Master's Degree in Web Technology: </strong>Universidad De La Salle Bajío (2009 – 2010)</li>
-        <li><strong class="font-semibold text-[#14162b]">Web Technology Specialist: </strong>Universidad De La Salle Bajío (2008 – 2009)</li>
-        <li><strong class="font-semibold text-[#14162b]">B.S. in Computer Systems Engineering (ISC): </strong>Instituto Tecnológico de León (2002 – 2007)</li>
-        <li><strong class="font-semibold text-[#14162b]">GenAI Training Path: </strong>Agentic Track, Technical Track &amp; Foundational (Coursera)</li>
-        <li><strong class="font-semibold text-[#14162b]">Appcelerator Certifications: </strong>Titanium Certified Mobile Developer (TCMD), Titanium Certified Expert Level 2 (TCE), and Titanium Certified Instructor (TCI)</li>
-      </ul>
-    </section>
+      <!-- EDUCATION & CERTIFICATIONS -->
+      <section>
+        <h2 id="cv-edu-title" class="font-mono text-xs font-medium uppercase tracking-[0.08em] text-[#0f766e] pb-2 mb-3 border-b border-[#e4e4e7]">
+          Education &amp; Certifications
+        </h2>
+        <ul id="cv-edu-list" class="list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed marker:text-[#0f766e]">
+          <li><strong class="font-semibold text-[#0c0c0e]">Master's Degree in Web Technology: </strong>Universidad De La Salle Bajío (2009 – 2010)</li>
+          <li><strong class="font-semibold text-[#0c0c0e]">Web Technology Specialist: </strong>Universidad De La Salle Bajío (2008 – 2009)</li>
+          <li><strong class="font-semibold text-[#0c0c0e]">B.S. in Computer Systems Engineering (ISC): </strong>Instituto Tecnológico de León (2002 – 2007)</li>
+          <li><strong class="font-semibold text-[#0c0c0e]">GenAI Training Path: </strong>Agentic Track, Technical Track &amp; Foundational (Coursera)</li>
+          <li><strong class="font-semibold text-[#0c0c0e]">Appcelerator Certifications: </strong>Titanium Certified Mobile Developer (TCMD), Titanium Certified Expert Level 2 (TCE), and Titanium Certified Instructor (TCI)</li>
+        </ul>
+      </section>
 
-  </main>
+    </main>
+  </div>
 
   <script type="module" src="/src/cv.js"></script>
 </body>

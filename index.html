@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="theme-color" content="#ffffff"/>
+  <meta name="theme-color" content="#fafaf9"/>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CGFL7T57SE"></script>
@@ -15,45 +15,44 @@
   </script>
 
   <title>Reymundo López — Lead Software Engineer &amp; Systems Architect</title>
-  <meta id="meta-description" name="description" content="15+ years building mission-critical platforms, payment systems, and AI-native tools that scale under real traffic—from 5M+ daily transit riders to zero-fee CoDi payments."/>
+  <meta id="meta-description" name="description" content="15+ years architecting mission-critical platforms, payment systems, and AI developer tooling—from 5M+ daily transit riders to zero-fee CoDi payments and MCP servers."/>
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 
   <link rel="stylesheet" href="/src/styles/main.css"/>
 </head>
-<body class="portfolio-a bg-white text-[#14162b] min-h-screen antialiased">
+<body class="bg-[#fafaf9] text-[#0c0c0e] min-h-screen antialiased">
 
-  <!-- CLEAN MINIMAL HEADER -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#e6e6ef]">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
-      <a href="#hero" class="text-[15px] sm:text-base font-extrabold tracking-[-0.02em] text-[#14162b] whitespace-nowrap shrink-0" id="nav-brand">
+  <!-- MINIMAL HEADER -->
+  <header class="sticky top-0 z-40 bg-[#fafaf9]/95 backdrop-blur-md border-b border-[#e4e4e7]">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-4">
+      <a href="#hero" class="text-[15px] sm:text-base font-bold tracking-[-0.02em] text-[#0c0c0e] whitespace-nowrap shrink-0" id="nav-brand">
         Reymundo López
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#474a63]" aria-label="Primary">
-        <a href="#proof" class="hover:text-[#14162b] transition-colors whitespace-nowrap" id="nav-link-proof">Proof</a>
-        <a href="#experience" class="hover:text-[#14162b] transition-colors whitespace-nowrap" id="nav-link-experience">Experience</a>
-        <a href="#work-with-me" class="hover:text-[#14162b] transition-colors whitespace-nowrap" id="nav-link-work">Work with me</a>
-        <a href="/cv.html" class="hover:text-[#14162b] transition-colors whitespace-nowrap" id="nav-link-cv">CV</a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#52525b]" aria-label="Primary">
+        <a href="#work" class="hover:text-[#0c0c0e] transition-colors whitespace-nowrap" id="nav-link-work">Work</a>
+        <a href="#experience" class="hover:text-[#0c0c0e] transition-colors whitespace-nowrap" id="nav-link-experience">Experience</a>
+        <a href="#engagement" class="hover:text-[#0c0c0e] transition-colors whitespace-nowrap" id="nav-link-engagement">Engagement</a>
+        <a href="/cv.html" class="hover:text-[#0c0c0e] transition-colors whitespace-nowrap" id="nav-link-cv">CV</a>
       </nav>
 
       <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-        <!-- Crisp EN / ES Pill Toggle -->
-        <div class="inline-flex items-center p-1 rounded-full bg-[#f0f0f7] border border-[#e6e6ef] text-xs font-semibold" role="group" aria-label="Language switch">
+        <div class="inline-flex items-center p-1 rounded-full bg-[#f4f4f2] border border-[#e4e4e7] text-xs font-medium" role="group" aria-label="Language switch">
           <button type="button" class="lang-btn px-2.5 py-1 rounded-full transition-all cursor-pointer" data-lang-btn="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn px-2.5 py-1 rounded-full transition-all cursor-pointer" data-lang-btn="es" aria-pressed="false">ES</button>
         </div>
 
-        <a href="https://wa.me/524767280600" target="_blank" rel="noopener noreferrer" id="nav-cta" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#4f46e5] hover:bg-[#4338ca] text-white text-sm font-semibold transition-colors whitespace-nowrap">
+        <a href="https://wa.me/524767280600" target="_blank" rel="noopener noreferrer" id="nav-cta" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#0c0c0e] hover:bg-[#0f766e] text-white text-sm font-medium transition-colors whitespace-nowrap">
           Let's talk
         </a>
 
-        <button type="button" id="mobile-menu-open" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#f0f0f7] border border-[#e6e6ef] text-[#14162b] hover:bg-[#e6e6ef] transition-colors" aria-controls="mobile-nav-dialog" aria-expanded="false" aria-label="Open menu">
+        <button type="button" id="mobile-menu-open" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg bg-white border border-[#e4e4e7] text-[#0c0c0e] hover:border-[#a1a1aa] transition-colors" aria-controls="mobile-nav-dialog" aria-expanded="false" aria-label="Open menu">
           <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 7h16M4 12h16M4 17h16"/>
           </svg>
         </button>
       </div>
@@ -64,33 +63,33 @@
   <dialog id="mobile-nav-dialog" class="mobile-sheet" aria-label="Navigation menu">
     <div class="h-full flex flex-col justify-between p-6">
       <div>
-        <div class="flex items-center justify-between pb-5 border-b border-[#e6e6ef]">
-          <span class="text-base font-extrabold tracking-[-0.02em] text-[#14162b]">Reymundo López</span>
-          <button type="button" id="mobile-menu-close" class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-[#f0f0f7] text-[#14162b] hover:bg-[#e6e6ef] transition-colors" aria-label="Close menu" autofocus>
+        <div class="flex items-center justify-between pb-5 border-b border-[#e4e4e7]">
+          <span class="text-base font-bold tracking-[-0.02em] text-[#0c0c0e]">Reymundo López</span>
+          <button type="button" id="mobile-menu-close" class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-white border border-[#e4e4e7] text-[#0c0c0e] hover:border-[#a1a1aa] transition-colors" aria-label="Close menu" autofocus>
             <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M6 18L18 6M6 6l12 12"/>
             </svg>
           </button>
         </div>
 
         <nav class="mt-4 flex flex-col" aria-label="Mobile navigation">
-          <a href="#proof" id="drawer-link-proof" class="py-3.5 text-base font-semibold text-[#14162b] border-b border-[#e6e6ef] hover:text-[#4f46e5] transition-colors">Proof</a>
-          <a href="#experience" id="drawer-link-experience" class="py-3.5 text-base font-semibold text-[#14162b] border-b border-[#e6e6ef] hover:text-[#4f46e5] transition-colors">Experience</a>
-          <a href="#work-with-me" id="drawer-link-work" class="py-3.5 text-base font-semibold text-[#14162b] border-b border-[#e6e6ef] hover:text-[#4f46e5] transition-colors">Work with me</a>
-          <a href="/cv.html" id="drawer-link-cv" class="py-3.5 text-base font-semibold text-[#14162b] border-b border-[#e6e6ef] hover:text-[#4f46e5] transition-colors">CV</a>
+          <a href="#work" id="drawer-link-work" class="py-3.5 text-base font-medium text-[#0c0c0e] border-b border-[#e4e4e7] hover:text-[#0f766e] transition-colors">Work</a>
+          <a href="#experience" id="drawer-link-experience" class="py-3.5 text-base font-medium text-[#0c0c0e] border-b border-[#e4e4e7] hover:text-[#0f766e] transition-colors">Experience</a>
+          <a href="#engagement" id="drawer-link-engagement" class="py-3.5 text-base font-medium text-[#0c0c0e] border-b border-[#e4e4e7] hover:text-[#0f766e] transition-colors">Engagement</a>
+          <a href="/cv.html" id="drawer-link-cv" class="py-3.5 text-base font-medium text-[#0c0c0e] border-b border-[#e4e4e7] hover:text-[#0f766e] transition-colors">CV</a>
         </nav>
 
-        <div class="mt-6 flex items-center justify-between p-3 rounded-xl bg-[#f6f6fb] border border-[#e6e6ef]">
-          <span class="text-xs font-semibold uppercase tracking-wider text-[#474a63]" id="drawer-lang-label">Language</span>
-          <div class="inline-flex items-center p-1 rounded-full bg-[#f0f0f7] border border-[#e6e6ef] text-xs font-semibold">
+        <div class="mt-6 flex items-center justify-between p-3 rounded-xl bg-white border border-[#e4e4e7]">
+          <span class="font-mono text-xs uppercase tracking-wider text-[#52525b]" id="drawer-lang-label">Language</span>
+          <div class="inline-flex items-center p-1 rounded-full bg-[#f4f4f2] border border-[#e4e4e7] text-xs font-medium">
             <button type="button" class="lang-btn px-3 py-1 rounded-full transition-all cursor-pointer" data-lang-btn="en" aria-pressed="true">EN</button>
             <button type="button" class="lang-btn px-3 py-1 rounded-full transition-all cursor-pointer" data-lang-btn="es" aria-pressed="false">ES</button>
           </div>
         </div>
       </div>
 
-      <div class="pt-5 border-t border-[#e6e6ef]">
-        <a href="https://wa.me/524767280600" target="_blank" rel="noopener noreferrer" id="drawer-cta" class="w-full inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-[#4f46e5] hover:bg-[#4338ca] text-white text-sm font-semibold transition-colors">
+      <div class="pt-5 border-t border-[#e4e4e7]">
+        <a href="https://wa.me/524767280600" target="_blank" rel="noopener noreferrer" id="drawer-cta" class="w-full inline-flex items-center justify-center px-5 py-3.5 rounded-lg bg-[#0c0c0e] hover:bg-[#0f766e] text-white text-sm font-medium transition-colors">
           Let's talk
         </a>
       </div>
@@ -98,305 +97,382 @@
   </dialog>
 
   <main>
-    <!-- HERO + ABOVE-THE-FOLD TRUST STRIP -->
-    <section id="hero" class="pt-8 sm:pt-12 lg:pt-14 pb-4">
+    <!-- EDITORIAL HERO + 4-METRIC ARCHITECTURAL STRIP -->
+    <section id="hero" class="pt-10 sm:pt-14 lg:pt-16 pb-10 sm:pb-14">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,390px)_1fr] gap-8 lg:gap-14 items-center">
-          <!-- Left: Large Rounded Portrait -->
-          <div class="w-full max-w-[360px] lg:max-w-none mx-auto">
+
+        <!-- Top Identity Row: Inline Compact Rounded Portrait + Role + Live Teal Dot -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-[#e4e4e7]">
+          <div class="flex items-center gap-4 min-w-0">
             <img
               id="hero-portrait"
               src="/images/reymundo-profile.jpg"
               alt="Portrait of Reymundo López"
-              width="800"
-              height="800"
+              width="72"
+              height="72"
               fetchpriority="high"
               decoding="async"
-              class="w-full aspect-square object-cover object-top rounded-[20px] bg-[#f0f0f7]"
+              class="w-16 h-16 sm:w-[72px] sm:h-[72px] rounded-[16px] object-cover object-top border border-[#e4e4e7] bg-[#f4f4f2] shrink-0"
             />
+            <div class="min-w-0">
+              <p class="text-base sm:text-lg font-semibold tracking-[-0.015em] text-[#0c0c0e]">
+                Reymundo López
+              </p>
+              <p class="text-xs sm:text-sm text-[#52525b] mt-0.5" id="hero-identity-role">
+                Lead Software Engineer &amp; Systems Architect
+              </p>
+            </div>
           </div>
 
-          <!-- Right: Role Pill, Tight Display H1, Lead, 3 Direct CTAs -->
-          <div class="min-w-0">
-            <div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#efeefe] text-[#33308f] text-xs sm:text-[13px] font-semibold tracking-tight mb-5" id="hero-role-pill">
-              Lead Software Engineer · Systems &amp; AI Architect
-            </div>
+          <div class="inline-flex items-center gap-2 self-start sm:self-auto px-3 py-1.5 rounded-full bg-[#f0fdfa] border border-[#0f766e]/20 text-xs font-mono text-[#0f766e]">
+            <span class="w-2 h-2 rounded-full bg-[#0f766e] shrink-0" aria-hidden="true"></span>
+            <span id="hero-availability">Available · Remote · US Central</span>
+          </div>
+        </div>
 
-            <h1 class="display-h1 text-[#14162b] mb-5" id="hero-title">
-              From zero to production—without the fragile code.
-            </h1>
+        <!-- Left-Aligned Editorial Headline + Lead + Action Row -->
+        <div class="pt-9 sm:pt-12 max-w-4xl">
+          <h1 class="swiss-h1 text-[#0c0c0e] mb-6">
+            <span id="hero-headline-lead">I architect systems that scale</span>
+            <span class="font-editorial-italic text-[#0f766e] font-normal whitespace-nowrap" id="hero-headline-accent">without the drama.</span>
+          </h1>
 
-            <p class="text-base sm:text-lg text-[#474a63] leading-relaxed max-w-2xl mb-7" id="hero-lead">
-              15+ years building mission-critical platforms, payment systems, and AI-native developer tools that scale under real traffic. From 5M+ daily transit riders in Chicago to zero-fee CoDi payments and MCP tooling.
-            </p>
+          <p class="text-base sm:text-xl text-[#52525b] leading-relaxed max-w-2xl mb-8" id="hero-lead">
+            15+ years building mission-critical platforms, payment infrastructure, and AI-native developer tooling. Proven across 5M+ daily transit riders, 5,000+ live IoT terminals, and zero-fee CoDi payments.
+          </p>
 
-            <div class="flex flex-wrap items-center gap-3">
-              <a
-                href="https://wa.me/524767280600"
-                target="_blank"
-                rel="noopener noreferrer"
-                id="hero-cta-primary"
-                class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[#4f46e5] hover:bg-[#4338ca] text-white text-sm font-semibold transition-colors shadow-sm"
-              >
-                Let's talk
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href="https://wa.me/524767280600"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="hero-cta-whatsapp"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-[#0c0c0e] hover:bg-[#0f766e] text-white text-sm font-medium transition-colors"
+            >
+              Message on WhatsApp
+            </a>
+            <a
+              href="mailto:me@reymundolopez.com"
+              id="hero-cta-email"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-white hover:border-[#0f766e] text-[#0c0c0e] border border-[#e4e4e7] text-sm font-mono transition-colors"
+            >
+              me@reymundolopez.com
+            </a>
+            <div class="flex flex-wrap items-center gap-5 pl-1 sm:pl-3 text-sm font-medium text-[#52525b]">
+              <a href="https://linkedin.com/in/reymundolopez" target="_blank" rel="noopener noreferrer" id="hero-link-linkedin" class="hover:text-[#0f766e] transition-colors">
+                LinkedIn ↗
               </a>
-              <a
-                href="https://linkedin.com/in/reymundolopez"
-                target="_blank"
-                rel="noopener noreferrer"
-                id="hero-cta-linkedin"
-                class="inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-[#f0f0f7] hover:bg-[#e6e6ef] text-[#14162b] text-sm font-semibold transition-colors"
-              >
-                LinkedIn
+              <a href="https://github.com/reymundolopez" target="_blank" rel="noopener noreferrer" id="hero-link-github" class="hover:text-[#0f766e] transition-colors">
+                GitHub ↗
               </a>
-              <a
-                href="/cv.html"
-                id="hero-cta-cv"
-                class="inline-flex items-center justify-center px-5 py-3.5 rounded-xl bg-[#f0f0f7] hover:bg-[#e6e6ef] text-[#14162b] text-sm font-semibold transition-colors"
-              >
-                See CV
+              <a href="/cv.html" id="hero-link-cv" class="text-[#0c0c0e] font-semibold hover:text-[#0f766e] transition-colors">
+                ATS CV →
               </a>
             </div>
           </div>
         </div>
 
-        <!-- INSTANT TRUST STRIP (Hairline top & bottom, visible above the fold on desktop) -->
-        <div class="mt-10 sm:mt-14 py-5 sm:py-6 border-y border-[#e6e6ef] flex flex-col lg:flex-row lg:items-center justify-between gap-3 lg:gap-8">
-          <span class="text-xs sm:text-sm font-semibold text-[#33308f] shrink-0" id="trust-strip-label">
-            15+ years shipping systems for
-          </span>
-          <div class="flex flex-wrap items-center gap-x-7 gap-y-2 text-sm sm:text-[15px] font-extrabold tracking-tight text-[#14162b]" id="trust-strip-orgs">
-            <span>Chicago Transit (CTA / Metra)</span>
-            <span>Coforge</span>
-            <span>Anexinet</span>
-            <span>Unosquare</span>
-          </div>
+        <!-- 4-Metric Architectural Strip -->
+        <div class="mt-10 sm:mt-14 grid grid-cols-2 lg:grid-cols-4 gap-px bg-[#e4e4e7] border border-[#e4e4e7] rounded-2xl overflow-hidden" id="hero-metrics-strip">
+          <!-- Populated by src/main.js -->
         </div>
+
       </div>
     </section>
 
-    <!-- PROOF SECTION: AAKPAY MX SPOTLIGHT + 2x2 PASTEL GRID -->
-    <section id="proof" class="py-12 sm:py-16">
+    <!-- 01 / FEATURED BUILD — INTERACTIVE AAKPAY MX SHOWCASE -->
+    <section id="work" class="py-10 sm:py-14">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="rounded-2xl border border-[#e4e4e7] overflow-hidden grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] bg-white">
 
-        <!-- Featured Build Spotlight — AakPay MX -->
-        <div class="rounded-[24px] bg-[#f6f6fb] border border-[#e6e6ef] p-6 sm:p-9 lg:p-10 mb-14 sm:mb-16">
-          <div class="grid grid-cols-1 lg:grid-cols-[1.2fr_0.9fr] gap-8 lg:gap-10 items-center">
-            <div class="min-w-0">
-              <div class="flex flex-wrap items-center gap-2.5 mb-3">
-                <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#efeefe] text-[#33308f] text-[11px] font-bold uppercase tracking-wider" id="spotlight-eyebrow">
-                  FEATURED BUILD · HACKATÓN MÉXICO
-                </span>
-                <span class="text-xs font-medium text-[#474a63]" id="spotlight-partners">
-                  pey · SpaceX Super Intelligence · AI Builders México
+          <!-- Left: Editorial White Panel -->
+          <div class="p-6 sm:p-9 lg:p-10 flex flex-col justify-between gap-8">
+            <div>
+              <div class="flex flex-wrap items-center gap-2.5 mb-4">
+                <span class="font-mono text-xs font-medium tracking-wider uppercase text-[#0f766e]" id="featured-index">
+                  01 / FEATURED BUILD
                 </span>
               </div>
 
-              <h2 class="text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] text-[#14162b] leading-[1.12] mb-3" id="spotlight-title">
-                AakPay MX 🐢 — Zero-Fee CoDi Payments + MCP Server for AI Agents
+              <p class="font-mono text-[11px] uppercase tracking-wider text-[#52525b] mb-3" id="featured-badge">
+                HACKATÓN MÉXICO · pey · SpaceX Super Intelligence · AI Builders México
+              </p>
+
+              <h2 class="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-[#0c0c0e] leading-[1.14] mb-4" id="featured-title">
+                AakPay MX 🐢 — Zero-Fee CoDi Payments &amp; MCP Server
               </h2>
 
-              <p class="text-sm sm:text-base text-[#474a63] leading-relaxed mb-5" id="spotlight-lead">
-                Pay or charge anyone in Mexico via CoDi with just a phone—no app install, no friction, zero fees.
+              <p class="text-sm sm:text-base text-[#52525b] leading-relaxed" id="featured-pitch">
+                Pay or charge anyone in Mexico via CoDi with just a phone number—no app install, no setup friction, and zero transaction fees.
               </p>
-
-              <ul class="space-y-3 text-sm sm:text-[15px] text-[#474a63] mb-7">
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#4f46e5] shrink-0" aria-hidden="true"></span>
-                  <span>
-                    <strong class="font-bold text-[#14162b]" id="spotlight-biz-label">Businesses:</strong>
-                    <span id="spotlight-biz-text">Instant CoDi payment links, batch payouts, cash-on-delivery collection, and employee expense requests.</span>
-                  </span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#4f46e5] shrink-0" aria-hidden="true"></span>
-                  <span>
-                    <strong class="font-bold text-[#14162b]" id="spotlight-dev-label">Developers &amp; AI Agents:</strong>
-                    <span id="spotlight-dev-text">Built-in CLI + MCP server so any LLM or coding agent integrates AakPay MX automatically—no digging through confusing docs.</span>
-                  </span>
-                </li>
-              </ul>
-
-              <div class="flex flex-wrap items-center gap-3">
-                <a
-                  href="https://aakpaymx.reymundolopez.com/app/company/inicio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="spotlight-try-live"
-                  class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#4f46e5] hover:bg-[#4338ca] text-white text-sm font-semibold transition-colors shadow-sm"
-                >
-                  Try it live
-                </a>
-                <a
-                  href="https://www.youtube.com/watch?v=hE_UnaYGY28"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="spotlight-watch-demo"
-                  class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-white hover:bg-[#f0f0f7] text-[#14162b] border border-[#e6e6ef] text-sm font-semibold transition-colors"
-                >
-                  Watch demo
-                </a>
-              </div>
             </div>
 
-            <!-- Minimal MCP + CLI Visual Preview -->
-            <div class="rounded-2xl bg-[#14162b] text-white p-5 sm:p-6 shadow-sm min-w-0">
-              <div class="flex items-center justify-between gap-2 pb-3.5 mb-4 border-b border-white/10">
-                <span class="font-mono text-[11px] text-white/70 truncate" id="spotlight-terminal-label">aakpay-mx-mcp · agent session</span>
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-[#4f46e5]/30 text-[#c7d2fe] font-mono text-[10px] font-medium shrink-0" id="spotlight-terminal-tag">
-                  MCP + CLI READY
-                </span>
-              </div>
-              <pre class="font-mono text-xs leading-relaxed text-white/90 overflow-x-auto"><code><span class="text-[#a5b4fc]">$</span> npx aakpay-mx mcp start
-<span class="text-emerald-400">✓</span> Connected: codi_links, batch_payouts, expenses
-
-<span class="text-white/55">// AI coding agent tool call</span>
-<span class="text-[#a5b4fc]">tool:</span> aakpay.create_codi_charge({
-  amount_mxn: <span class="text-amber-300">1250</span>,
-  phone: <span class="text-emerald-300">"+52 476 728 0600"</span>,
-  fee: <span class="text-amber-300">0</span>
-})
-<span class="text-emerald-400">→</span> CoDi QR ready · zero commission</code></pre>
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a
+                href="https://aakpaymx.reymundolopez.com/app/company/inicio"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="featured-try-live"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-[#0f766e] hover:bg-[#115e59] text-white text-sm font-medium transition-colors"
+              >
+                Try Live App ↗
+              </a>
+              <a
+                href="https://www.youtube.com/watch?v=hE_UnaYGY28"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="featured-watch-demo"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-white hover:border-[#0c0c0e] text-[#0c0c0e] border border-[#e4e4e7] text-sm font-medium transition-colors"
+              >
+                Watch Demo ↗
+              </a>
             </div>
           </div>
-        </div>
 
-        <!-- 2x2 Pastel Proof Grid -->
-        <h2 class="display-h2 text-[#14162b] mb-7 sm:mb-9" id="proof-heading">
-          Sound familiar?
-        </h2>
+          <!-- Right: Obsidian Interactive 2-Tab Panel -->
+          <div class="bg-[#0c0c0e] text-white p-6 sm:p-8 lg:p-9 flex flex-col justify-between gap-6 min-w-0">
+            <div>
+              <!-- 2-Tab Switcher -->
+              <div class="inline-flex flex-wrap items-center gap-1 p-1 rounded-lg bg-white/10 border border-white/10 mb-6" role="tablist" aria-label="AakPay MX perspectives">
+                <button
+                  type="button"
+                  role="tab"
+                  id="tab-btn-businesses"
+                  aria-selected="true"
+                  aria-controls="tab-panel-businesses"
+                  data-aakpay-tab="businesses"
+                  class="aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer bg-white text-[#0c0c0e]"
+                >
+                  For Businesses
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  id="tab-btn-developers"
+                  aria-selected="false"
+                  aria-controls="tab-panel-developers"
+                  data-aakpay-tab="developers"
+                  class="aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer text-white/75 hover:text-white"
+                >
+                  For Developers &amp; MCP
+                </button>
+              </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6" id="proof-grid">
-          <!-- Populated by src/main.js -->
+              <!-- Panel 1: For Businesses -->
+              <div id="tab-panel-businesses" role="tabpanel" aria-labelledby="tab-btn-businesses" class="space-y-4">
+                <h3 class="text-base sm:text-lg font-semibold text-white tracking-tight" id="featured-biz-title">
+                  CoDi payment flows without app friction
+                </h3>
+                <ul class="space-y-3 text-sm text-white/80 leading-relaxed" id="featured-biz-bullets">
+                  <!-- Populated by src/main.js -->
+                </ul>
+              </div>
+
+              <!-- Panel 2: For Developers & MCP -->
+              <div id="tab-panel-developers" role="tabpanel" aria-labelledby="tab-btn-developers" hidden class="space-y-4">
+                <p class="text-xs sm:text-[13px] text-white/80 leading-relaxed" id="featured-dev-summary">
+                  Built-in CLI and Model Context Protocol (MCP) server so any LLM or coding agent integrates AakPay MX automatically—zero manual doc-digging.
+                </p>
+                <div class="rounded-xl bg-white/[0.04] border border-white/10 p-4 overflow-x-auto">
+                  <div class="font-mono text-[11px] text-white/55 pb-2.5 mb-3 border-b border-white/10 truncate" id="featured-dev-caption">
+                    aakpay-mx-mcp · Autonomous coding-agent integration
+                  </div>
+                  <pre class="font-mono text-xs leading-relaxed text-white/90"><code><span class="text-[#5eead4]">$</span> npx aakpay-mx mcp start
+<span class="text-[#5eead4]">✓</span> tools: create_codi_link, batch_payout, cod_collect
+
+<span class="text-white/50">// Agent MCP invocation</span>
+{
+  <span class="text-[#5eead4]">"mcpServers"</span>: {
+    <span class="text-[#5eead4]">"aakpay-mx"</span>: {
+      <span class="text-[#5eead4]">"command"</span>: <span class="text-amber-300">"npx"</span>,
+      <span class="text-[#5eead4]">"args"</span>: [<span class="text-amber-300">"-y"</span>, <span class="text-amber-300">"aakpay-mx-mcp"</span>]
+    }
+  }
+}</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-white/55">
+              <span>aakpaymx.reymundolopez.com</span>
+              <span class="text-[#5eead4]">CoDi · CLI · MCP</span>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
 
-    <!-- WHERE I'VE DONE IT -->
-    <section id="experience" class="py-12 sm:py-16">
+    <!-- 02 / PRODUCTION TRACK RECORD — CRISP MONOCHROME BENTO GRID -->
+    <section id="track-record" class="py-10 sm:py-14">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
-        <h2 class="display-h2 text-[#14162b] mb-7 sm:mb-9" id="experience-heading">
-          Where I've done it
-        </h2>
-
-        <div class="border-t border-[#e6e6ef]" id="experience-rows">
-          <!-- Populated by src/main.js -->
-        </div>
-
-        <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-[#474a63]">
-          <p>
-            <strong class="font-bold text-[#14162b]" id="experience-earlier-label">Earlier:</strong>
-            <span id="experience-earlier-list">ITexico, Universidad De La Salle Bajío, HDI Seguros</span>
+        <div class="mb-7 sm:mb-9">
+          <p class="font-mono text-xs font-medium tracking-wider uppercase text-[#0f766e] mb-2" id="track-index">
+            02 / PRODUCTION TRACK RECORD
           </p>
-          <div class="flex flex-wrap items-center gap-5 shrink-0">
-            <a href="/cv.html" id="experience-cv-link" class="font-semibold text-[#4f46e5] hover:text-[#33308f] transition-colors">
-              Full Technical CV →
-            </a>
-            <a href="/Reymundo_Lopez_Resume.pdf" download="Reymundo_Lopez_Resume.pdf" target="_blank" rel="noopener noreferrer" id="experience-pdf-link" class="font-semibold text-[#14162b] hover:text-[#4f46e5] transition-colors">
-              Download PDF
-            </a>
+          <h2 class="swiss-h2 text-[#0c0c0e]" id="track-heading">
+            Verified engineering outcomes.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5" id="track-grid">
+          <!-- Populated by src/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / EXPERIENCE — ASYMMETRIC SWISS TIMELINE -->
+    <section id="experience" class="py-10 sm:py-14">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-[0.32fr_0.68fr] gap-8 lg:gap-12 items-start">
+
+          <!-- Left Column (~30%) -->
+          <div>
+            <p class="font-mono text-xs font-medium tracking-wider uppercase text-[#0f766e] mb-2" id="exp-index">
+              03 / EXPERIENCE
+            </p>
+            <h2 class="swiss-h2 text-[#0c0c0e] mb-3" id="exp-heading">
+              Where I've shipped.
+            </h2>
+            <p class="text-sm sm:text-[15px] text-[#52525b] leading-relaxed" id="exp-intro">
+              From high-volume US transit payments to enterprise IoT security and AI-native fintech platforms.
+            </p>
+          </div>
+
+          <!-- Right Column (~70%) -->
+          <div>
+            <div class="border-t border-[#e4e4e7]" id="exp-rows">
+              <!-- Populated by src/main.js -->
+            </div>
+
+            <div class="pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-sm text-[#52525b]">
+              <p>
+                <strong class="font-semibold text-[#0c0c0e]" id="exp-earlier-label">Earlier (2008 — 2014):</strong>
+                <span id="exp-earlier-text">ITexico, Babker, Universidad De La Salle Bajío (OS Lecturer), HDI Seguros.</span>
+              </p>
+              <div class="flex flex-wrap items-center gap-5 shrink-0 font-medium">
+                <a href="/cv.html" id="exp-cv-link" class="text-[#0f766e] hover:text-[#115e59] transition-colors">
+                  Read Full ATS CV →
+                </a>
+                <a href="/Reymundo_Lopez_Resume.pdf" download="Reymundo_Lopez_Resume.pdf" target="_blank" rel="noopener noreferrer" id="exp-pdf-link" class="text-[#0c0c0e] hover:text-[#0f766e] transition-colors">
+                  Download PDF
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / ENGAGEMENT — HAIRLINE-SPLIT ARCHITECTURAL BOX -->
+    <section id="engagement" class="py-10 sm:py-14">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="mb-7 sm:mb-9">
+          <p class="font-mono text-xs font-medium tracking-wider uppercase text-[#0f766e] mb-2" id="eng-index">
+            04 / ENGAGEMENT
+          </p>
+          <h2 class="swiss-h2 text-[#0c0c0e]" id="eng-heading">
+            Two ways to work together.
+          </h2>
+        </div>
+
+        <div class="rounded-2xl border border-[#e4e4e7] bg-white grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#e4e4e7]">
+          <!-- Left: Leadership & Embedded -->
+          <div class="p-6 sm:p-9 lg:p-10 flex flex-col justify-between gap-8">
+            <div>
+              <p class="font-mono text-xs font-medium uppercase tracking-wider text-[#0f766e] mb-3" id="eng-left-eyebrow">
+                01 · LEADERSHIP &amp; EMBEDDED
+              </p>
+              <h3 class="text-2xl font-bold tracking-[-0.025em] text-[#0c0c0e] mb-2.5" id="eng-left-title">
+                Join your engineering team
+              </h3>
+              <p class="text-sm sm:text-[15px] text-[#52525b] leading-relaxed mb-6" id="eng-left-subtitle">
+                Staff / Lead Engineer or Systems Architect embedded directly alongside your core team.
+              </p>
+              <ul class="space-y-2.5 text-sm text-[#0c0c0e]" id="eng-left-bullets">
+                <!-- Populated by src/main.js -->
+              </ul>
+            </div>
+
+            <div>
+              <a
+                href="mailto:me@reymundolopez.com"
+                id="eng-left-cta"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-[#0c0c0e] hover:bg-[#0f766e] text-white text-sm font-medium transition-colors"
+              >
+                Discuss a role →
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Scoped Delivery -->
+          <div class="p-6 sm:p-9 lg:p-10 flex flex-col justify-between gap-8">
+            <div>
+              <p class="font-mono text-xs font-medium uppercase tracking-wider text-[#0f766e] mb-3" id="eng-right-eyebrow">
+                02 · SCOPED DELIVERY
+              </p>
+              <h3 class="text-2xl font-bold tracking-[-0.025em] text-[#0c0c0e] mb-2.5" id="eng-right-title">
+                Ship or unblock a system
+              </h3>
+              <p class="text-sm sm:text-[15px] text-[#52525b] leading-relaxed mb-6" id="eng-right-subtitle">
+                Focused architecture rescue, AI/MCP integration, or greenfield product build.
+              </p>
+              <ul class="space-y-2.5 text-sm text-[#0c0c0e]" id="eng-right-bullets">
+                <!-- Populated by src/main.js -->
+              </ul>
+            </div>
+
+            <div>
+              <a
+                href="mailto:me@reymundolopez.com"
+                id="eng-right-cta"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-white hover:border-[#0f766e] text-[#0c0c0e] border border-[#e4e4e7] text-sm font-medium transition-colors"
+              >
+                Scope a project →
+              </a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TWO WAYS TO WORK WITH ME -->
-    <section id="work-with-me" class="py-12 sm:py-16">
-      <div class="max-w-6xl mx-auto px-5 sm:px-8">
-        <h2 class="display-h2 text-[#14162b] mb-7 sm:mb-9" id="work-heading">
-          Two ways to work with me
-        </h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <!-- Dark Contrast Card: Full-time / Embedded -->
-          <article class="rounded-[24px] bg-[#14162b] text-white p-7 sm:p-9 flex flex-col justify-between gap-8">
-            <div>
-              <p class="text-xs font-bold uppercase tracking-wider text-white/70 mb-2" id="work-ft-eyebrow">
-                Full-time / Embedded
-              </p>
-              <h3 class="text-2xl sm:text-[28px] font-extrabold tracking-[-0.03em] text-white mb-3" id="work-ft-title">
-                Join your team
-              </h3>
-              <p class="text-sm sm:text-[15px] text-white/80 leading-relaxed mb-6" id="work-ft-subtitle">
-                Lead / Staff Engineer or Systems Architect embedded directly with your engineering org.
-              </p>
-              <ul class="space-y-2.5 text-sm sm:text-[15px] text-white/95" id="work-ft-bullets">
-                <!-- Populated by src/main.js -->
-              </ul>
-            </div>
-
-            <div>
-              <a
-                href="mailto:me@reymundolopez.com"
-                id="work-ft-cta"
-                class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white hover:bg-[#f0f0f7] text-[#14162b] text-sm font-bold transition-colors"
-              >
-                Talk about a role
-              </a>
-            </div>
-          </article>
-
-          <!-- Indigo-Tint Card: Consulting / Scoped Build -->
-          <article class="rounded-[24px] bg-[#efeefe] text-[#14162b] p-7 sm:p-9 flex flex-col justify-between gap-8">
-            <div>
-              <p class="text-xs font-bold uppercase tracking-wider text-[#33308f] mb-2" id="work-con-eyebrow">
-                Consulting / Scoped Build
-              </p>
-              <h3 class="text-2xl sm:text-[28px] font-extrabold tracking-[-0.03em] text-[#14162b] mb-3" id="work-con-title">
-                Solve one hard problem
-              </h3>
-              <p class="text-sm sm:text-[15px] text-[#33365a] leading-relaxed mb-6" id="work-con-subtitle">
-                A scoped product build, AI/MCP integration, or architecture rescue.
-              </p>
-              <ul class="space-y-2.5 text-sm sm:text-[15px] text-[#14162b]" id="work-con-bullets">
-                <!-- Populated by src/main.js -->
-              </ul>
-            </div>
-
-            <div>
-              <a
-                href="mailto:me@reymundolopez.com"
-                id="work-con-cta"
-                class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-[#4f46e5] hover:bg-[#4338ca] text-white text-sm font-bold transition-colors shadow-sm"
-              >
-                Ask about consulting
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- BOLD INDIGO CONTACT BANNER (No redundant footer bar) -->
+    <!-- 05 / START A CONVERSATION — REFINED OBSIDIAN CLOSING CARD -->
     <section id="contact" class="pt-4 pb-12 sm:pb-16">
       <div class="max-w-6xl mx-auto px-5 sm:px-8">
-        <div class="rounded-[28px] bg-[#4f46e5] text-white p-7 sm:p-11 lg:p-14">
-          <h2 class="display-banner-h2 text-white mb-4" id="contact-heading">
-            Tell me what you're building.
-          </h2>
-          <p class="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed mb-8 sm:mb-10" id="contact-availability">
-            Open to Staff/Lead roles and selective consulting. Remote from Mexico on U.S. Central time.
+        <div class="rounded-[16px] bg-[#0c0c0e] text-white p-7 sm:p-11 lg:p-14">
+          <p class="font-mono text-xs font-medium tracking-wider uppercase text-[#5eead4] mb-4" id="contact-index">
+            05 / START A CONVERSATION
           </p>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
+          <h2 class="swiss-closing-h2 text-white mb-4">
+            <span id="contact-heading-lead">Let's build something</span>
+            <span class="font-editorial-italic text-[#5eead4] font-normal" id="contact-heading-accent">reliable.</span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-white/75 max-w-2xl leading-relaxed mb-8 sm:mb-10" id="contact-availability">
+            Open to Staff/Lead engineering roles and selective consulting. Remote from Mexico on U.S. Central time.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
             <a
               href="https://wa.me/524767280600"
               target="_blank"
               rel="noopener noreferrer"
               id="contact-card-whatsapp"
-              class="min-w-0 rounded-2xl bg-white hover:bg-[#f6f6fb] p-4 sm:p-5 transition-colors block"
+              class="min-w-0 rounded-xl border border-white/15 bg-white/[0.03] hover:border-[#0f766e] hover:bg-white/[0.06] p-4 sm:p-5 transition-colors block"
             >
-              <span class="block text-xs font-medium text-[#474a63] mb-1" id="contact-wa-label">WhatsApp</span>
-              <span class="block text-sm sm:text-[15px] font-bold text-[#14162b]" id="contact-wa-value">+52 476 728 0600</span>
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-white/60 mb-1.5" id="contact-wa-label">WhatsApp</span>
+              <span class="block text-sm font-medium text-white" id="contact-wa-value">+52 476 728 0600</span>
             </a>
 
             <a
               href="mailto:me@reymundolopez.com"
               id="contact-card-email"
-              class="min-w-0 rounded-2xl bg-white hover:bg-[#f6f6fb] p-4 sm:p-5 transition-colors block"
+              class="min-w-0 rounded-xl border border-white/15 bg-white/[0.03] hover:border-[#0f766e] hover:bg-white/[0.06] p-4 sm:p-5 transition-colors block"
             >
-              <span class="block text-xs font-medium text-[#474a63] mb-1" id="contact-email-label">Email</span>
-              <span class="block text-sm sm:text-[15px] font-bold text-[#14162b] break-all" id="contact-email-value">me@reymundolopez.com</span>
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-white/60 mb-1.5" id="contact-email-label">Email</span>
+              <span class="block text-sm font-medium text-white break-all" id="contact-email-value">me@reymundolopez.com</span>
             </a>
 
             <a
@@ -404,10 +480,10 @@
               target="_blank"
               rel="noopener noreferrer"
               id="contact-card-linkedin"
-              class="min-w-0 rounded-2xl bg-white hover:bg-[#f6f6fb] p-4 sm:p-5 transition-colors block"
+              class="min-w-0 rounded-xl border border-white/15 bg-white/[0.03] hover:border-[#0f766e] hover:bg-white/[0.06] p-4 sm:p-5 transition-colors block"
             >
-              <span class="block text-xs font-medium text-[#474a63] mb-1" id="contact-li-label">LinkedIn</span>
-              <span class="block text-sm sm:text-[15px] font-bold text-[#14162b]" id="contact-li-value">Reymundo López</span>
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-white/60 mb-1.5" id="contact-li-label">LinkedIn</span>
+              <span class="block text-sm font-medium text-white" id="contact-li-value">Reymundo López</span>
             </a>
 
             <a
@@ -415,10 +491,10 @@
               target="_blank"
               rel="noopener noreferrer"
               id="contact-card-github"
-              class="min-w-0 rounded-2xl bg-white hover:bg-[#f6f6fb] p-4 sm:p-5 transition-colors block"
+              class="min-w-0 rounded-xl border border-white/15 bg-white/[0.03] hover:border-[#0f766e] hover:bg-white/[0.06] p-4 sm:p-5 transition-colors block"
             >
-              <span class="block text-xs font-medium text-[#474a63] mb-1" id="contact-gh-label">GitHub</span>
-              <span class="block text-sm sm:text-[15px] font-bold text-[#14162b]" id="contact-gh-value">@reymundolopez</span>
+              <span class="block font-mono text-[11px] uppercase tracking-wider text-white/60 mb-1.5" id="contact-gh-label">GitHub</span>
+              <span class="block text-sm font-medium text-white" id="contact-gh-value">@reymundolopez</span>
             </a>
           </div>
         </div>

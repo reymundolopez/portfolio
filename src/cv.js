@@ -25,23 +25,23 @@ function renderRoleBlocks(containerId, items) {
   container.replaceChildren(
     ...items.map((item) => {
       const article = document.createElement('article');
-      article.className = 'cv-role pt-5 first:pt-0 border-t border-[#e6e6ef] first:border-t-0';
+      article.className = 'cv-role pt-5 first:pt-0 border-t border-[#e4e4e7] first:border-t-0';
 
       const h3 = document.createElement('h3');
-      h3.className = 'text-[15px] sm:text-base font-bold text-[#14162b] leading-snug';
+      h3.className = 'text-[15px] sm:text-base font-bold text-[#0c0c0e] leading-snug';
       h3.textContent = item.heading;
 
       const subline = document.createElement('p');
-      subline.className = 'text-xs sm:text-[13px] font-semibold text-[#33308f] mt-1 mb-2.5';
+      subline.className = 'font-mono text-xs text-[#0f766e] mt-1 mb-2.5';
       subline.textContent = item.subline;
 
       const ul = document.createElement('ul');
-      ul.className = 'list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed marker:text-[#4f46e5]';
+      ul.className = 'list-disc list-outside pl-5 space-y-1.5 text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed marker:text-[#0f766e]';
 
       item.bullets.forEach((b) => {
         const li = document.createElement('li');
         const strong = document.createElement('strong');
-        strong.className = 'font-semibold text-[#14162b]';
+        strong.className = 'font-semibold text-[#0c0c0e]';
         strong.textContent = `${b.lead} `;
         li.append(strong, document.createTextNode(b.text));
         ul.appendChild(li);
@@ -60,10 +60,10 @@ function renderSkills(categories) {
   list.replaceChildren(
     ...categories.map((cat) => {
       const li = document.createElement('li');
-      li.className = 'text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed';
+      li.className = 'text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed';
 
       const strong = document.createElement('strong');
-      strong.className = 'font-bold text-[#14162b]';
+      strong.className = 'font-semibold text-[#0c0c0e]';
       strong.textContent = `${cat.label}: `;
 
       li.append(strong, document.createTextNode(cat.items));
@@ -79,10 +79,10 @@ function renderEducation(items) {
   list.replaceChildren(
     ...items.map((item) => {
       const li = document.createElement('li');
-      li.className = 'text-[13.5px] sm:text-sm text-[#474a63] leading-relaxed';
+      li.className = 'text-[13.5px] sm:text-sm text-[#52525b] leading-relaxed';
 
       const strong = document.createElement('strong');
-      strong.className = 'font-semibold text-[#14162b]';
+      strong.className = 'font-semibold text-[#0c0c0e]';
       strong.textContent = `${item.lead} `;
 
       li.append(strong, document.createTextNode(item.text));
@@ -96,9 +96,9 @@ function updateToggleButtons() {
     const isActive = btn.getAttribute('data-lang-btn') === currentLang;
     btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     if (isActive) {
-      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-full bg-white text-[#4f46e5] font-bold shadow-sm transition-all cursor-pointer';
+      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-full bg-white text-[#0c0c0e] font-semibold shadow-sm transition-all cursor-pointer';
     } else {
-      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-full text-[#474a63] hover:text-[#14162b] font-semibold transition-all cursor-pointer';
+      btn.className = 'cv-lang-btn px-2.5 py-1 rounded-full text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer';
     }
   });
 }

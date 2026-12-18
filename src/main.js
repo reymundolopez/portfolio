@@ -1,29 +1,7 @@
 import { translations } from './data/translations.js';
 
-const PROOF_THEME_CLASSES = {
-  lavender: {
-    card: 'bg-[#efeefe]',
-    quote: 'text-[#33365a]',
-    body: 'text-[#33365a]'
-  },
-  mint: {
-    card: 'bg-[#e6f6ee]',
-    quote: 'text-[#23503b]',
-    body: 'text-[#23503b]'
-  },
-  peach: {
-    card: 'bg-[#fff0e8]',
-    quote: 'text-[#5a3a2a]',
-    body: 'text-[#5a3a2a]'
-  },
-  butter: {
-    card: 'bg-[#fff7d9]',
-    quote: 'text-[#54481a]',
-    body: 'text-[#54481a]'
-  }
-};
-
 let currentLang = 'en';
+let activeAakPayTab = 'businesses';
 
 function detectInitialLanguage() {
   const saved = localStorage.getItem('preferred_lang');
@@ -46,99 +24,189 @@ function updateToggleButtons() {
     const isActive = btn.getAttribute('data-lang-btn') === currentLang;
     btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     if (isActive) {
-      btn.className = 'lang-btn px-2.5 py-1 rounded-full bg-white text-[#4f46e5] font-bold shadow-sm transition-all cursor-pointer';
+      btn.className = 'lang-btn px-2.5 py-1 rounded-full bg-white text-[#0c0c0e] font-semibold shadow-sm transition-all cursor-pointer';
     } else {
-      btn.className = 'lang-btn px-2.5 py-1 rounded-full text-[#474a63] hover:text-[#14162b] font-semibold transition-all cursor-pointer';
+      btn.className = 'lang-btn px-2.5 py-1 rounded-full text-[#52525b] hover:text-[#0c0c0e] font-medium transition-all cursor-pointer';
     }
   });
 }
 
-function renderTrustStrip(trustStrip) {
-  setText('trust-strip-label', trustStrip.label);
-  const container = document.getElementById('trust-strip-orgs');
-  if (!container) return;
-  container.replaceChildren(
-    ...trustStrip.orgs.map((name) => {
-      const span = document.createElement('span');
-      span.textContent = name;
-      return span;
+function setAakPayTab(tabKey) {
+  if (tabKey !== 'businesses' && tabKey !== 'developers') return;
+  activeAakPayTab = tabKey;
+
+  const bizBtn = document.getElementById('tab-btn-businesses');
+  const devBtn = document.getElementById('tab-btn-developers');
+  const bizPanel = document.getElementById('tab-panel-businesses');
+  const devPanel = document.getElementById('tab-panel-developers');
+
+  const isBiz = tabKey === 'businesses';
+
+  if (bizBtn && devBtn) {
+    bizBtn.setAttribute('aria-selected', isBiz ? 'true' : 'false');
+    devBtn.setAttribute('aria-selected', isBiz ? 'false' : 'true');
+    bizBtn.className = isBiz
+      ? 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer bg-white text-[#0c0c0e]'
+      : 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer text-white/75 hover:text-white';
+    devBtn.className = !isBiz
+      ? 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer bg-white text-[#0c0c0e]'
+      : 'aakpay-tab px-3.5 py-2 rounded-md text-xs font-medium transition-colors cursor-pointer text-white/75 hover:text-white';
+  }
+
+  if (bizPanel && devPanel) {
+    bizPanel.hidden = !isBiz;
+    devPanel.hidden = isBiz;
+  }
+}
+
+function renderHeroMetrics(metrics) {
+  const strip = document.getElementById('hero-metrics-strip');
+  if (!strip) return;
+
+  strip.replaceChildren(
+    ...metrics.map((m) => {
+      const cell = document.createElement('div');
+      cell.className = 'bg-white p-5 sm:p-6';
+
+      const val = document.createElement('div');
+      val.className = 'swiss-strip-metric text-[#0c0c0e] mb-1';
+      val.textContent = m.value;
+
+      const label = document.createElement('div');
+      label.className = 'text-xs sm:text-[13px] text-[#52525b]';
+      label.textContent = m.label;
+
+      cell.append(val, label);
+      return cell;
     })
   );
 }
 
-function renderProofGrid(proof) {
-  setText('proof-heading', proof.heading);
-  const grid = document.getElementById('proof-grid');
+function renderFeatured(featured) {
+  setText('featured-index', featured.index);
+  setText('featured-badge', featured.badge);
+  setText('featured-title', featured.title);
+  setText('featured-pitch', featured.pitch);
+  setText('featured-try-live', featured.tryLive);
+  setText('featured-watch-demo', featured.watchDemo);
+  setText('tab-btn-businesses', featured.tabBusinesses);
+  setText('tab-btn-developers', featured.tabDevelopers);
+  setText('featured-biz-title', featured.bizPanelTitle);
+  setText('featured-dev-summary', featured.devSummary);
+  setText('featured-dev-caption', featured.devPanelCaption);
+
+  const bizList = document.getElementById('featured-biz-bullets');
+  if (bizList) {
+    bizList.replaceChildren(
+      ...featured.bizBullets.map((item) => {
+        const li = document.createElement('li');
+        li.className = 'flex items-start gap-2.5';
+
+        const dot = document.createElement('span');
+        dot.className = 'mt-2 w-1.5 h-1.5 rounded-full bg-[#5eead4] shrink-0';
+        dot.setAttribute('aria-hidden', 'true');
+
+        const wrap = document.createElement('span');
+        const strong = document.createElement('strong');
+        strong.className = 'font-semibold text-white';
+        strong.textContent = `${item.label} `;
+
+        wrap.append(strong, document.createTextNode(item.text));
+        li.append(dot, wrap);
+        return li;
+      })
+    );
+  }
+}
+
+function renderTrackRecord(track) {
+  setText('track-index', track.index);
+  setText('track-heading', track.heading);
+
+  const grid = document.getElementById('track-grid');
   if (!grid) return;
 
   grid.replaceChildren(
-    ...proof.cards.map((card) => {
-      const palette = PROOF_THEME_CLASSES[card.theme] || PROOF_THEME_CLASSES.lavender;
+    ...track.cards.map((card) => {
       const article = document.createElement('article');
-      article.className = `proof-card rounded-[24px] ${palette.card} p-7 sm:p-9 flex flex-col justify-between gap-4`;
+      article.className = 'track-card rounded-2xl bg-white border border-[#e4e4e7] p-6 sm:p-8 flex flex-col justify-between gap-4';
 
       const top = document.createElement('div');
 
-      const quote = document.createElement('p');
-      quote.className = `text-sm sm:text-[15px] font-medium ${palette.quote} mb-4`;
-      quote.textContent = card.quote;
+      const tag = document.createElement('p');
+      tag.className = 'font-mono text-[11px] font-medium tracking-wider uppercase text-[#0f766e] mb-3';
+      tag.textContent = card.tag;
 
       const metric = document.createElement('div');
-      metric.className = 'display-metric text-[#14162b] mb-3';
+      metric.className = 'swiss-metric text-[#0c0c0e] mb-3';
       metric.textContent = card.metric;
 
       const context = document.createElement('p');
-      context.className = 'text-sm sm:text-[15px] font-bold text-[#14162b] mb-2.5';
+      context.className = 'text-sm sm:text-[15px] font-semibold text-[#0c0c0e] mb-2';
       context.textContent = card.context;
 
       const body = document.createElement('p');
-      body.className = `text-sm sm:text-[15px] ${palette.body} leading-relaxed`;
+      body.className = 'text-sm text-[#52525b] leading-relaxed';
       body.textContent = card.body;
 
-      top.append(quote, metric, context, body);
+      top.append(tag, metric, context, body);
       article.appendChild(top);
       return article;
     })
   );
 }
 
-function renderExperience(experience) {
-  setText('experience-heading', experience.heading);
-  const rowsContainer = document.getElementById('experience-rows');
-  if (rowsContainer) {
-    rowsContainer.replaceChildren(
-      ...experience.rows.map((row) => {
-        const div = document.createElement('div');
-        div.className = 'py-6 sm:py-7 border-b border-[#e6e6ef] grid grid-cols-1 md:grid-cols-[270px_1fr] gap-2 md:gap-8 items-baseline';
+function renderExperience(exp) {
+  setText('exp-index', exp.index);
+  setText('exp-heading', exp.heading);
+  setText('exp-intro', exp.intro);
+
+  const rows = document.getElementById('exp-rows');
+  if (rows) {
+    rows.replaceChildren(
+      ...exp.rows.map((row) => {
+        const item = document.createElement('div');
+        item.className = 'py-5 sm:py-6 border-b border-[#e4e4e7] space-y-2';
+
+        const header = document.createElement('div');
+        header.className = 'flex flex-col sm:flex-row sm:items-baseline justify-between gap-1';
 
         const left = document.createElement('div');
+        left.className = 'flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5';
+
         const company = document.createElement('h3');
-        company.className = 'text-lg font-extrabold tracking-tight text-[#14162b]';
+        company.className = 'text-base sm:text-lg font-bold tracking-tight text-[#0c0c0e]';
         company.textContent = row.company;
 
-        const meta = document.createElement('p');
-        meta.className = 'text-xs sm:text-sm font-semibold text-[#33308f] mt-0.5';
-        meta.textContent = row.meta;
+        const role = document.createElement('span');
+        role.className = 'text-sm font-medium text-[#0f766e]';
+        role.textContent = row.role;
 
-        left.append(company, meta);
+        left.append(company, role);
+
+        const period = document.createElement('span');
+        period.className = 'font-mono text-xs text-[#52525b] shrink-0';
+        period.textContent = row.period;
+
+        header.append(left, period);
 
         const summary = document.createElement('p');
-        summary.className = 'text-sm sm:text-[15px] text-[#474a63] leading-relaxed';
+        summary.className = 'text-sm text-[#52525b] leading-relaxed';
         summary.textContent = row.summary;
 
-        div.append(left, summary);
-        return div;
+        item.append(header, summary);
+        return item;
       })
     );
   }
 
-  setText('experience-earlier-label', experience.earlierLabel);
-  setText('experience-earlier-list', experience.earlierList);
-  setText('experience-cv-link', experience.cvLink);
-  setText('experience-pdf-link', experience.pdfLink);
+  setText('exp-earlier-label', exp.earlierLabel);
+  setText('exp-earlier-text', exp.earlierText);
+  setText('exp-cv-link', exp.cvLink);
+  setText('exp-pdf-link', exp.pdfLink);
 }
 
-function renderBulletList(id, bullets, dotClass) {
+function renderBulletList(id, bullets) {
   const ul = document.getElementById(id);
   if (!ul) return;
 
@@ -147,47 +215,47 @@ function renderBulletList(id, bullets, dotClass) {
       const li = document.createElement('li');
       li.className = 'flex items-start gap-2.5';
 
-      const dot = document.createElement('span');
-      dot.className = `mt-2 w-1.5 h-1.5 rounded-full ${dotClass} shrink-0`;
-      dot.setAttribute('aria-hidden', 'true');
+      const dash = document.createElement('span');
+      dash.className = 'font-mono text-xs text-[#0f766e] mt-0.5 shrink-0';
+      dash.setAttribute('aria-hidden', 'true');
+      dash.textContent = '—';
 
       const span = document.createElement('span');
       span.textContent = text;
 
-      li.append(dot, span);
+      li.append(dash, span);
       return li;
     })
   );
 }
 
-function renderWorkWithMe(workWithMe) {
-  setText('work-heading', workWithMe.heading);
+function renderEngagement(eng) {
+  setText('eng-index', eng.index);
+  setText('eng-heading', eng.heading);
 
-  const ft = workWithMe.fullTime;
-  setText('work-ft-eyebrow', ft.eyebrow);
-  setText('work-ft-title', ft.title);
-  setText('work-ft-subtitle', ft.subtitle);
-  renderBulletList('work-ft-bullets', ft.bullets, 'bg-white/70');
-  setText('work-ft-cta', ft.cta);
-  const ftCta = document.getElementById('work-ft-cta');
-  if (ftCta) {
-    ftCta.setAttribute(
+  setText('eng-left-eyebrow', eng.left.eyebrow);
+  setText('eng-left-title', eng.left.title);
+  setText('eng-left-subtitle', eng.left.subtitle);
+  renderBulletList('eng-left-bullets', eng.left.bullets);
+  setText('eng-left-cta', eng.left.cta);
+  const leftCta = document.getElementById('eng-left-cta');
+  if (leftCta) {
+    leftCta.setAttribute(
       'href',
-      `mailto:me@reymundolopez.com?subject=${encodeURIComponent(ft.mailSubject)}&body=${encodeURIComponent(ft.mailBody)}`
+      `mailto:me@reymundolopez.com?subject=${encodeURIComponent(eng.left.mailSubject)}&body=${encodeURIComponent(eng.left.mailBody)}`
     );
   }
 
-  const con = workWithMe.consulting;
-  setText('work-con-eyebrow', con.eyebrow);
-  setText('work-con-title', con.title);
-  setText('work-con-subtitle', con.subtitle);
-  renderBulletList('work-con-bullets', con.bullets, 'bg-[#4f46e5]');
-  setText('work-con-cta', con.cta);
-  const conCta = document.getElementById('work-con-cta');
-  if (conCta) {
-    conCta.setAttribute(
+  setText('eng-right-eyebrow', eng.right.eyebrow);
+  setText('eng-right-title', eng.right.title);
+  setText('eng-right-subtitle', eng.right.subtitle);
+  renderBulletList('eng-right-bullets', eng.right.bullets);
+  setText('eng-right-cta', eng.right.cta);
+  const rightCta = document.getElementById('eng-right-cta');
+  if (rightCta) {
+    rightCta.setAttribute(
       'href',
-      `mailto:me@reymundolopez.com?subject=${encodeURIComponent(con.mailSubject)}&body=${encodeURIComponent(con.mailBody)}`
+      `mailto:me@reymundolopez.com?subject=${encodeURIComponent(eng.right.mailSubject)}&body=${encodeURIComponent(eng.right.mailBody)}`
     );
   }
 }
@@ -197,21 +265,19 @@ function renderPageContent() {
 
   document.title = t.meta.title;
   const metaDesc = document.getElementById('meta-description');
-  if (metaDesc) {
-    metaDesc.setAttribute('content', t.meta.description);
-  }
+  if (metaDesc) metaDesc.setAttribute('content', t.meta.description);
 
-  // Header & Drawer Navigation
+  // Navigation & Drawer
   setText('nav-brand', t.nav.brand);
-  setText('nav-link-proof', t.nav.proof);
+  setText('nav-link-work', t.nav.work);
   setText('nav-link-experience', t.nav.experience);
-  setText('nav-link-work', t.nav.workWithMe);
+  setText('nav-link-engagement', t.nav.engagement);
   setText('nav-link-cv', t.nav.cv);
   setText('nav-cta', t.nav.letsTalk);
 
-  setText('drawer-link-proof', t.nav.proof);
+  setText('drawer-link-work', t.nav.work);
   setText('drawer-link-experience', t.nav.experience);
-  setText('drawer-link-work', t.nav.workWithMe);
+  setText('drawer-link-engagement', t.nav.engagement);
   setText('drawer-link-cv', t.nav.cv);
   setText('drawer-lang-label', t.nav.languageLabel);
   setText('drawer-cta', t.nav.letsTalk);
@@ -221,9 +287,9 @@ function renderPageContent() {
   const closeBtn = document.getElementById('mobile-menu-close');
   if (closeBtn) closeBtn.setAttribute('aria-label', t.nav.menuClose);
 
-  // WhatsApp direct URL with localized message
+  // WhatsApp direct links
   const waHref = `https://wa.me/524767280600?text=${encodeURIComponent(t.hero.waPrefilled)}`;
-  ['nav-cta', 'drawer-cta', 'hero-cta-primary', 'contact-card-whatsapp'].forEach((id) => {
+  ['nav-cta', 'drawer-cta', 'hero-cta-whatsapp', 'contact-card-whatsapp'].forEach((id) => {
     const el = document.getElementById(id);
     if (el) el.setAttribute('href', waHref);
   });
@@ -231,41 +297,28 @@ function renderPageContent() {
   // Hero
   const portrait = document.getElementById('hero-portrait');
   if (portrait) portrait.setAttribute('alt', t.hero.portraitAlt);
-  setText('hero-role-pill', t.hero.rolePill);
-  setText('hero-title', t.hero.title);
+  setText('hero-identity-role', t.hero.identityRole);
+  setText('hero-availability', t.hero.availability);
+  setText('hero-headline-lead', t.hero.headlineLead);
+  setText('hero-headline-accent', t.hero.headlineAccent);
   setText('hero-lead', t.hero.lead);
-  setText('hero-cta-primary', t.hero.ctaPrimary);
-  setText('hero-cta-linkedin', t.hero.ctaLinkedIn);
-  setText('hero-cta-cv', t.hero.ctaCv);
+  setText('hero-cta-whatsapp', t.hero.ctaWhatsApp);
+  setText('hero-cta-email', t.hero.ctaEmail);
+  setText('hero-link-linkedin', t.hero.linkLinkedIn);
+  setText('hero-link-github', t.hero.linkGitHub);
+  setText('hero-link-cv', t.hero.linkCv);
+  renderHeroMetrics(t.hero.metrics);
 
-  // Trust strip
-  renderTrustStrip(t.trustStrip);
-
-  // Spotlight (AakPay MX)
-  setText('spotlight-eyebrow', t.spotlight.eyebrow);
-  setText('spotlight-partners', t.spotlight.partners);
-  setText('spotlight-title', t.spotlight.title);
-  setText('spotlight-lead', t.spotlight.lead);
-  setText('spotlight-biz-label', `${t.spotlight.bizLabel}:`);
-  setText('spotlight-biz-text', t.spotlight.bizText);
-  setText('spotlight-dev-label', `${t.spotlight.devLabel}:`);
-  setText('spotlight-dev-text', t.spotlight.devText);
-  setText('spotlight-try-live', t.spotlight.tryLive);
-  setText('spotlight-watch-demo', t.spotlight.watchDemo);
-  setText('spotlight-terminal-label', t.spotlight.terminalLabel);
-  setText('spotlight-terminal-tag', t.spotlight.terminalTag);
-
-  // Proof grid
-  renderProofGrid(t.proof);
-
-  // Experience
+  // Sections
+  renderFeatured(t.featured);
+  renderTrackRecord(t.trackRecord);
   renderExperience(t.experience);
+  renderEngagement(t.engagement);
 
-  // Work with me
-  renderWorkWithMe(t.workWithMe);
-
-  // Contact Banner
-  setText('contact-heading', t.contact.heading);
+  // Contact Card
+  setText('contact-index', t.contact.index);
+  setText('contact-heading-lead', t.contact.headingLead);
+  setText('contact-heading-accent', t.contact.headingAccent);
   setText('contact-availability', t.contact.availability);
   setText('contact-wa-label', t.contact.whatsapp.label);
   setText('contact-wa-value', t.contact.whatsapp.value);
@@ -284,6 +337,7 @@ export function setLanguage(lang) {
   document.documentElement.lang = lang;
   renderPageContent();
   updateToggleButtons();
+  setAakPayTab(activeAakPayTab);
 
   if (typeof window.gtag === 'function') {
     window.gtag('event', 'language_switch', { language: lang });
@@ -295,11 +349,28 @@ document.addEventListener('DOMContentLoaded', () => {
   document.documentElement.lang = currentLang;
   renderPageContent();
   updateToggleButtons();
+  setAakPayTab(activeAakPayTab);
 
   document.querySelectorAll('.lang-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const lang = btn.getAttribute('data-lang-btn');
-      setLanguage(lang);
+      setLanguage(btn.getAttribute('data-lang-btn'));
+    });
+  });
+
+  // Interactive AakPay MX 2-tab switcher
+  const tabBtns = Array.from(document.querySelectorAll('.aakpay-tab'));
+  tabBtns.forEach((btn, idx) => {
+    btn.addEventListener('click', () => {
+      setAakPayTab(btn.getAttribute('data-aakpay-tab'));
+    });
+    btn.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+        event.preventDefault();
+        const nextIdx = (idx + 1) % tabBtns.length;
+        const nextBtn = tabBtns[nextIdx];
+        setAakPayTab(nextBtn.getAttribute('data-aakpay-tab'));
+        nextBtn.focus();
+      }
     });
   });
 
@@ -325,7 +396,6 @@ document.addEventListener('DOMContentLoaded', () => {
     openBtn.addEventListener('click', openSheet);
     closeBtn.addEventListener('click', closeSheet);
 
-    // Light-dismiss when tapping outside the sheet panel (on the dialog backdrop)
     dialog.addEventListener('click', (event) => {
       const rect = dialog.getBoundingClientRect();
       const clickedOutside =
