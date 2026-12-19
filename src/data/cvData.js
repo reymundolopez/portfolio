@@ -166,7 +166,7 @@ export const cvData = {
       items: [
         {
           heading: "AakPay MX — Creator & Lead Systems Architect | Hackatón México (pey, SpaceX Super Intelligence, AI Builders México)",
-          subline: "Zero-Fee CoDi Payment Platform & MCP Server for AI Agents (aakpaymx.reymundolopez.com)",
+          subline: "Zero-Fee CoDi Payment Platform & MCP Server for AI Agents (aakpay.mx)",
           bullets: [
             {
               lead: "Zero-Fee CoDi Payments:",
@@ -378,7 +378,7 @@ export const cvData = {
       items: [
         {
           heading: "AakPay MX — Creador y Arquitecto Principal | Hackatón México (pey, SpaceX Super Intelligence, AI Builders México)",
-          subline: "Plataforma de Pagos CoDi Sin Comisiones y Servidor MCP para Agentes de IA (aakpaymx.reymundolopez.com)",
+          subline: "Plataforma de Pagos CoDi Sin Comisiones y Servidor MCP para Agentes de IA (aakpay.mx)",
           bullets: [
             {
               lead: "Pagos CoDi Sin Comisiones:",
